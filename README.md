@@ -66,7 +66,7 @@ python -m unittest discover -s tests -v
 The build stops if any reconciliation fails, so a published dashboard always
 ties to the insurers' printed subtotals.
 
-**Quarterly pages** (2025Q1 to 2026Q2) run the same steps on `extract/<YYYYQn>/`. They show every insurer
+**Quarterly pages** (2025Q1 to 2026Q3) run the same steps on `extract/<YYYYQn>/`. They show every insurer
 extracted for the quarter, year to date, against the same quarter a year earlier where it was extracted
 (the 2025 quarters have none). The CSM release ratio is annualised (× 12 / months to date); industry
 changes are like for like over the insurers present in both periods (`industry_common.csv`); the
