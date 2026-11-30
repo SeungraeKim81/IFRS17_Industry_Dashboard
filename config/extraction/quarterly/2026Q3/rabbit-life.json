@@ -352,9 +352,9 @@
   },
   "oci_equity_fvoci": {
    "2026Q3": {
+    "const": 0,
     "page": 11,
-    "not_disclosed": "",
-    "heading_seen": "งบกำไรขาดทุนเบ็ดเสร็จ (ต่อ) สำหรับงวดเก้าเดือนสิ้นสุดวันที่ 30 กันยายน 2569, กำไรขาดทุนเบ็ดเสร็จอื่น (หน่วย: บาท)"
+    "evidence": "no equity FVOCI line on the statement"
    }
   },
   "oci_total": {

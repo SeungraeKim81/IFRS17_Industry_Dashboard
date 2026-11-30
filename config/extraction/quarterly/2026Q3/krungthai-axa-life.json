@@ -396,9 +396,9 @@
   },
   "oci_reins_finance": {
    "2026Q3": {
+    "const": 0,
     "page": 8,
-    "not_disclosed": "",
-    "heading_seen": "งบกำไรขาดทุนเบ็ดเสร็จ (ต่อ) สำหรับงวดเก้าเดือนสิ้นสุดวันที่ 30 กันยายน 2569, กำไรขาดทุนเบ็ดเสร็จอื่น (หน่วย: พันบาท)"
+    "evidence": "one line for insurance contracts issued and reinsurance contracts held; it is in oci_ins_finance"
    }
   },
   "oci_equity_fvoci": {
