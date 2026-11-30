@@ -44,5 +44,16 @@
     "title": "Reading the CSM quadrant",
     "companies": [],
     "body": "A release ratio of roughly 8-13% is the normal run-off pace for a stable book. Far above it, the store is drawn down quickly relative to what remains; far below it, the runway is long. New business below 1.0x the release for more than a year or two is the early warning on future earnings."
+  },
+  {
+    "id": "samsung_restatement",
+    "periods": [
+      "2026Q3"
+    ],
+    "title": "Samsung Life restated prior-period income tax",
+    "companies": [
+      "Samsung Life"
+    ],
+    "body": "In its 3Q2026 interim statements Samsung Life corrected the income tax on its TFRS 17 figures for prior periods (note 1.4): deferred tax liabilities rose, and retained earnings at 1 January 2025 and 2026 and the 2025 net profit were restated down. This page keeps the comparative as originally reported (3Q2025 from the 3Q2025 statements), so Samsung's change in net profit and equity against the comparative period mixes the correction with the year's performance. Profit before tax, the insurance service result and the CSM measures are not affected. The nine months also carry the correction for the first half of 2026, which the 2Q2026 page shows as originally reported."
   }
 ]
