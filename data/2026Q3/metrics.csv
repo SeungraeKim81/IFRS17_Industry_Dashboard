@@ -1,0 +1,1281 @@
+company,fiscal_year,metric,value,rank_desc,n
+AIA Thailand,2026Q3,insurance_revenue,71368,1,20
+Thai Life,2026Q3,insurance_revenue,27203.872,2,20
+Muang Thai Life,2026Q3,insurance_revenue,23010.189,3,20
+Allianz Ayudhya,2026Q3,insurance_revenue,21454.127,4,20
+FWD Thailand,2026Q3,insurance_revenue,20637.258,5,20
+Krungthai-AXA Life,2026Q3,insurance_revenue,18787.029,6,20
+Bangkok Life,2026Q3,insurance_revenue,9787.236,8,20
+Prudential Life,2026Q3,insurance_revenue,10511.452,7,20
+Generali Life,2026Q3,insurance_revenue,6622.391055,9,20
+Ocean Life,2026Q3,insurance_revenue,4327.423,11,20
+CHUBB Life,2026Q3,insurance_revenue,4535.612811,10,20
+Tokio Marine Life,2026Q3,insurance_revenue,4311.395855,12,20
+Dhipaya Life,2026Q3,insurance_revenue,2989.37961,13,20
+Southeast Life,2026Q3,insurance_revenue,2822.029,14,20
+Samsung Life,2026Q3,insurance_revenue,2142.088266,15,20
+T Life,2026Q3,insurance_revenue,341.867823,17,20
+Rabbit Life,2026Q3,insurance_revenue,228.366725,20,20
+BUI Life,2026Q3,insurance_revenue,303.156685,19,20
+Phillip Life,2026Q3,insurance_revenue,520.454653,16,20
+Saha Life,2026Q3,insurance_revenue,329.990795,18,20
+AIA Thailand,2026Q3,net_profit,16164,1,20
+Thai Life,2026Q3,net_profit,9015.064,2,20
+Muang Thai Life,2026Q3,net_profit,7584.795,3,20
+Allianz Ayudhya,2026Q3,net_profit,6280.777,5,20
+FWD Thailand,2026Q3,net_profit,7141.933,4,20
+Krungthai-AXA Life,2026Q3,net_profit,5428.161,6,20
+Bangkok Life,2026Q3,net_profit,4826.162,7,20
+Prudential Life,2026Q3,net_profit,2428.958,8,20
+Generali Life,2026Q3,net_profit,552.946856,13,20
+Ocean Life,2026Q3,net_profit,1478.203,9,20
+CHUBB Life,2026Q3,net_profit,390.777375,15,20
+Tokio Marine Life,2026Q3,net_profit,312.379922,16,20
+Dhipaya Life,2026Q3,net_profit,611.682155,12,20
+Southeast Life,2026Q3,net_profit,860.509,11,20
+Samsung Life,2026Q3,net_profit,522.93873,14,20
+T Life,2026Q3,net_profit,136.386736,17,20
+Rabbit Life,2026Q3,net_profit,13.818503,20,20
+BUI Life,2026Q3,net_profit,36.65525,19,20
+Phillip Life,2026Q3,net_profit,925.187735,10,20
+Saha Life,2026Q3,net_profit,94.559125,18,20
+AIA Thailand,2026Q3,csm_close,203220,1,20
+Thai Life,2026Q3,csm_close,92871.86,2,20
+Muang Thai Life,2026Q3,csm_close,76581.225,3,20
+Allianz Ayudhya,2026Q3,csm_close,73295.49,4,20
+FWD Thailand,2026Q3,csm_close,59894.349,5,20
+Krungthai-AXA Life,2026Q3,csm_close,43200.778,7,20
+Bangkok Life,2026Q3,csm_close,45903.664,6,20
+Prudential Life,2026Q3,csm_close,24707.157,8,20
+Generali Life,2026Q3,csm_close,3249.355,14,20
+Ocean Life,2026Q3,csm_close,9519.178,9,20
+CHUBB Life,2026Q3,csm_close,3212.889553,15,20
+Tokio Marine Life,2026Q3,csm_close,7626.378296,10,20
+Dhipaya Life,2026Q3,csm_close,4303.083,13,20
+Southeast Life,2026Q3,csm_close,6147.057,11,20
+Samsung Life,2026Q3,csm_close,5603.133,12,20
+T Life,2026Q3,csm_close,196.301,18,20
+Rabbit Life,2026Q3,csm_close,616.089,17,20
+BUI Life,2026Q3,csm_close,21.097957,20,20
+Phillip Life,2026Q3,csm_close,731.093,16,20
+Saha Life,2026Q3,csm_close,195.024402,19,20
+AIA Thailand,2026Q3,nb_csm,16329,1,20
+Thai Life,2026Q3,nb_csm,7611.309,4,20
+Muang Thai Life,2026Q3,nb_csm,9138.17,3,20
+Allianz Ayudhya,2026Q3,nb_csm,4931.349,7,20
+FWD Thailand,2026Q3,nb_csm,11581.343,2,20
+Krungthai-AXA Life,2026Q3,nb_csm,5411.085,5,20
+Bangkok Life,2026Q3,nb_csm,3452.408,8,20
+Prudential Life,2026Q3,nb_csm,5389.135,6,20
+Generali Life,2026Q3,nb_csm,677.689,11,20
+Ocean Life,2026Q3,nb_csm,452.191,15,20
+CHUBB Life,2026Q3,nb_csm,1414.323859,10,20
+Tokio Marine Life,2026Q3,nb_csm,664.358043,12,20
+Dhipaya Life,2026Q3,nb_csm,622.825,14,20
+Southeast Life,2026Q3,nb_csm,629.304,13,20
+Samsung Life,2026Q3,nb_csm,1748.991,9,20
+T Life,2026Q3,nb_csm,113.79,17,20
+Rabbit Life,2026Q3,nb_csm,346.278,16,20
+BUI Life,2026Q3,nb_csm,41.58223,19,20
+Phillip Life,2026Q3,nb_csm,42.824,18,20
+Saha Life,2026Q3,nb_csm,2.147446,20,20
+AIA Thailand,2026Q3,nb_pv_premium,95995,1,20
+Thai Life,2026Q3,nb_pv_premium,45225.406,5,20
+Muang Thai Life,2026Q3,nb_pv_premium,69753.662,3,20
+Allianz Ayudhya,2026Q3,nb_pv_premium,33958.232,7,20
+FWD Thailand,2026Q3,nb_pv_premium,75496.761,2,20
+Krungthai-AXA Life,2026Q3,nb_pv_premium,43558.371,6,20
+Bangkok Life,2026Q3,nb_pv_premium,25897.099,8,20
+Prudential Life,2026Q3,nb_pv_premium,50388.865,4,20
+Generali Life,2026Q3,nb_pv_premium,8353.589,12,20
+Ocean Life,2026Q3,nb_pv_premium,4310.639,14,20
+CHUBB Life,2026Q3,nb_pv_premium,9927.834541,10,20
+Tokio Marine Life,2026Q3,nb_pv_premium,3792.111411,15,20
+Dhipaya Life,2026Q3,nb_pv_premium,9642.192,11,20
+Southeast Life,2026Q3,nb_pv_premium,7612.813,13,20
+Samsung Life,2026Q3,nb_pv_premium,13264.458,9,20
+T Life,2026Q3,nb_pv_premium,2981.51,16,20
+Rabbit Life,2026Q3,nb_pv_premium,1147.107,17,20
+BUI Life,2026Q3,nb_pv_premium,323.844116,20,20
+Phillip Life,2026Q3,nb_pv_premium,437.176,19,20
+Saha Life,2026Q3,nb_pv_premium,450.267408,18,20
+AIA Thailand,2026Q3,isr_gross,17414,1,20
+Thai Life,2026Q3,isr_gross,9942.633,2,20
+Muang Thai Life,2026Q3,isr_gross,6838.282,5,20
+Allianz Ayudhya,2026Q3,isr_gross,8682.552,3,20
+FWD Thailand,2026Q3,isr_gross,7393.871,4,20
+Krungthai-AXA Life,2026Q3,isr_gross,5810.437,6,20
+Bangkok Life,2026Q3,isr_gross,3578.114,7,20
+Prudential Life,2026Q3,isr_gross,2255.659,8,20
+Generali Life,2026Q3,isr_gross,1122.363625,11,20
+Ocean Life,2026Q3,isr_gross,1512.851,9,20
+CHUBB Life,2026Q3,isr_gross,454.537505,15,20
+Tokio Marine Life,2026Q3,isr_gross,1200.352477,10,20
+Dhipaya Life,2026Q3,isr_gross,545.113318,14,20
+Southeast Life,2026Q3,isr_gross,963.45,12,20
+Samsung Life,2026Q3,isr_gross,714.08836,13,20
+T Life,2026Q3,isr_gross,50.252598,18,20
+Rabbit Life,2026Q3,isr_gross,28.253688,19,20
+BUI Life,2026Q3,isr_gross,50.327993,17,20
+Phillip Life,2026Q3,isr_gross,-257.4279,20,20
+Saha Life,2026Q3,isr_gross,65.970576,16,20
+AIA Thailand,2026Q3,net_inv_result,12615,1,20
+Thai Life,2026Q3,net_inv_result,2302.38,5,20
+Muang Thai Life,2026Q3,net_inv_result,5504.58,2,20
+Allianz Ayudhya,2026Q3,net_inv_result,77.73,17,20
+FWD Thailand,2026Q3,net_inv_result,2932.822,3,20
+Krungthai-AXA Life,2026Q3,net_inv_result,1635.206,6,20
+Bangkok Life,2026Q3,net_inv_result,2677.112,4,20
+Prudential Life,2026Q3,net_inv_result,1136.994,8,20
+Generali Life,2026Q3,net_inv_result,153.822434,16,20
+Ocean Life,2026Q3,net_inv_result,682.314,9,20
+CHUBB Life,2026Q3,net_inv_result,419.4655,11,20
+Tokio Marine Life,2026Q3,net_inv_result,-94.215819,20,20
+Dhipaya Life,2026Q3,net_inv_result,346.241494,12,20
+Southeast Life,2026Q3,net_inv_result,537.853,10,20
+Samsung Life,2026Q3,net_inv_result,164.042885,14,20
+T Life,2026Q3,net_inv_result,158.941823,15,20
+Rabbit Life,2026Q3,net_inv_result,217.732564,13,20
+BUI Life,2026Q3,net_inv_result,14.762788,19,20
+Phillip Life,2026Q3,net_inv_result,1351.391865,7,20
+Saha Life,2026Q3,net_inv_result,31.674631,18,20
+AIA Thailand,2026Q3,pbt,20205,1,20
+Thai Life,2026Q3,pbt,11036.251,2,20
+Muang Thai Life,2026Q3,pbt,9399.632,3,20
+Allianz Ayudhya,2026Q3,pbt,7845.774,5,20
+FWD Thailand,2026Q3,pbt,8928.559,4,20
+Krungthai-AXA Life,2026Q3,pbt,6727.884,6,20
+Bangkok Life,2026Q3,pbt,5772.932,7,20
+Prudential Life,2026Q3,pbt,3041.161,8,20
+Generali Life,2026Q3,pbt,636.980283,14,20
+Ocean Life,2026Q3,pbt,1748.286,9,20
+CHUBB Life,2026Q3,pbt,495.536642,15,20
+Tokio Marine Life,2026Q3,pbt,385.946013,16,20
+Dhipaya Life,2026Q3,pbt,763.292871,13,20
+Southeast Life,2026Q3,pbt,1049.401,11,20
+Samsung Life,2026Q3,pbt,771.378989,12,20
+T Life,2026Q3,pbt,129.079825,17,20
+Rabbit Life,2026Q3,pbt,15.892722,20,20
+BUI Life,2026Q3,pbt,39.427725,19,20
+Phillip Life,2026Q3,pbt,1072.609857,10,20
+Saha Life,2026Q3,pbt,73.717246,18,20
+AIA Thailand,2026Q3,ism_gross,0.244003,11,20
+Thai Life,2026Q3,ism_gross,0.365486,3,20
+Muang Thai Life,2026Q3,ism_gross,0.297185,9,20
+Allianz Ayudhya,2026Q3,ism_gross,0.404703,1,20
+FWD Thailand,2026Q3,ism_gross,0.358278,4,20
+Krungthai-AXA Life,2026Q3,ism_gross,0.309279,8,20
+Bangkok Life,2026Q3,ism_gross,0.36559,2,20
+Prudential Life,2026Q3,ism_gross,0.214591,12,20
+Generali Life,2026Q3,ism_gross,0.16948,15,20
+Ocean Life,2026Q3,ism_gross,0.349596,5,20
+CHUBB Life,2026Q3,ism_gross,0.100215,19,20
+Tokio Marine Life,2026Q3,ism_gross,0.278414,10,20
+Dhipaya Life,2026Q3,ism_gross,0.18235,14,20
+Southeast Life,2026Q3,ism_gross,0.341403,6,20
+Samsung Life,2026Q3,ism_gross,0.333361,7,20
+T Life,2026Q3,ism_gross,0.146994,17,20
+Rabbit Life,2026Q3,ism_gross,0.123721,18,20
+BUI Life,2026Q3,ism_gross,0.166013,16,20
+Phillip Life,2026Q3,ism_gross,-0.494621,20,20
+Saha Life,2026Q3,ism_gross,0.199916,13,20
+AIA Thailand,2026Q3,ism_net,0.147475,15,20
+Thai Life,2026Q3,ism_net,0.36184,2,20
+Muang Thai Life,2026Q3,ism_net,0.283009,9,20
+Allianz Ayudhya,2026Q3,ism_net,0.392093,1,20
+FWD Thailand,2026Q3,ism_net,0.347732,6,20
+Krungthai-AXA Life,2026Q3,ism_net,0.307091,8,20
+Bangkok Life,2026Q3,ism_net,0.359683,3,20
+Prudential Life,2026Q3,ism_net,0.189713,12,20
+Generali Life,2026Q3,ism_net,0.116891,16,20
+Ocean Life,2026Q3,ism_net,0.354137,4,20
+CHUBB Life,2026Q3,ism_net,0.081316,17,20
+Tokio Marine Life,2026Q3,ism_net,0.244024,10,20
+Dhipaya Life,2026Q3,ism_net,0.181455,13,20
+Southeast Life,2026Q3,ism_net,0.351281,5,20
+Samsung Life,2026Q3,ism_net,0.326224,7,20
+T Life,2026Q3,ism_net,0.067321,18,20
+Rabbit Life,2026Q3,ism_net,0.002934,19,20
+BUI Life,2026Q3,ism_net,0.166013,14,20
+Phillip Life,2026Q3,ism_net,-0.490123,20,20
+Saha Life,2026Q3,ism_net,0.20064,11,20
+AIA Thailand,2026Q3,inv_margin,0.17676,7,20
+Thai Life,2026Q3,inv_margin,0.084634,15,20
+Muang Thai Life,2026Q3,inv_margin,0.239224,5,20
+Allianz Ayudhya,2026Q3,inv_margin,0.003623,19,20
+FWD Thailand,2026Q3,inv_margin,0.142113,9,20
+Krungthai-AXA Life,2026Q3,inv_margin,0.087039,14,20
+Bangkok Life,2026Q3,inv_margin,0.273531,4,20
+Prudential Life,2026Q3,inv_margin,0.108167,11,20
+Generali Life,2026Q3,inv_margin,0.023228,18,20
+Ocean Life,2026Q3,inv_margin,0.157672,8,20
+CHUBB Life,2026Q3,inv_margin,0.092483,13,20
+Tokio Marine Life,2026Q3,inv_margin,-0.021853,20,20
+Dhipaya Life,2026Q3,inv_margin,0.115824,10,20
+Southeast Life,2026Q3,inv_margin,0.190591,6,20
+Samsung Life,2026Q3,inv_margin,0.076581,16,20
+T Life,2026Q3,inv_margin,0.464922,3,20
+Rabbit Life,2026Q3,inv_margin,0.953434,2,20
+BUI Life,2026Q3,inv_margin,0.048697,17,20
+Phillip Life,2026Q3,inv_margin,2.59656,1,20
+Saha Life,2026Q3,inv_margin,0.095986,12,20
+AIA Thailand,2026Q3,other_ratio,-0.041125,5,20
+Thai Life,2026Q3,other_ratio,-0.040787,4,20
+Muang Thai Life,2026Q3,other_ratio,-0.113734,16,20
+Allianz Ayudhya,2026Q3,other_ratio,-0.030016,2,20
+FWD Thailand,2026Q3,other_ratio,-0.057202,11,20
+Krungthai-AXA Life,2026Q3,other_ratio,-0.036017,3,20
+Bangkok Life,2026Q3,other_ratio,-0.043371,8,20
+Prudential Life,2026Q3,other_ratio,-0.008561,1,20
+Generali Life,2026Q3,other_ratio,-0.043933,9,20
+Ocean Life,2026Q3,other_ratio,-0.107808,15,20
+CHUBB Life,2026Q3,other_ratio,-0.064544,12,20
+Tokio Marine Life,2026Q3,other_ratio,-0.132654,17,20
+Dhipaya Life,2026Q3,other_ratio,-0.041944,6,20
+Southeast Life,2026Q3,other_ratio,-0.170011,19,20
+Samsung Life,2026Q3,other_ratio,-0.042699,7,20
+T Life,2026Q3,other_ratio,-0.154671,18,20
+Rabbit Life,2026Q3,other_ratio,-0.886775,20,20
+BUI Life,2026Q3,other_ratio,-0.084653,14,20
+Phillip Life,2026Q3,other_ratio,-0.045528,10,20
+Saha Life,2026Q3,other_ratio,-0.073234,13,20
+AIA Thailand,2026Q3,tax_ratio,-0.056622,9,20
+Thai Life,2026Q3,tax_ratio,-0.074298,15,20
+Muang Thai Life,2026Q3,tax_ratio,-0.078871,16,20
+Allianz Ayudhya,2026Q3,tax_ratio,-0.072946,14,20
+FWD Thailand,2026Q3,tax_ratio,-0.086573,17,20
+Krungthai-AXA Life,2026Q3,tax_ratio,-0.069182,13,20
+Bangkok Life,2026Q3,tax_ratio,-0.096735,18,20
+Prudential Life,2026Q3,tax_ratio,-0.058242,10,20
+Generali Life,2026Q3,tax_ratio,-0.012689,5,20
+Ocean Life,2026Q3,tax_ratio,-0.062412,11,20
+CHUBB Life,2026Q3,tax_ratio,-0.023097,7,20
+Tokio Marine Life,2026Q3,tax_ratio,-0.017063,6,20
+Dhipaya Life,2026Q3,tax_ratio,-0.050716,8,20
+Southeast Life,2026Q3,tax_ratio,-0.066935,12,20
+Samsung Life,2026Q3,tax_ratio,-0.11598,19,20
+T Life,2026Q3,tax_ratio,0.021373,2,20
+Rabbit Life,2026Q3,tax_ratio,-0.009083,3,20
+BUI Life,2026Q3,tax_ratio,-0.009145,4,20
+Phillip Life,2026Q3,tax_ratio,-0.283256,20,20
+Saha Life,2026Q3,tax_ratio,0.063159,1,20
+AIA Thailand,2026Q3,npm,0.226488,14,20
+Thai Life,2026Q3,npm,0.331389,6,20
+Muang Thai Life,2026Q3,npm,0.329628,7,20
+Allianz Ayudhya,2026Q3,npm,0.292754,9,20
+FWD Thailand,2026Q3,npm,0.34607,4,20
+Krungthai-AXA Life,2026Q3,npm,0.288931,10,20
+Bangkok Life,2026Q3,npm,0.493108,2,20
+Prudential Life,2026Q3,npm,0.231077,13,20
+Generali Life,2026Q3,npm,0.083497,18,20
+Ocean Life,2026Q3,npm,0.34159,5,20
+CHUBB Life,2026Q3,npm,0.086158,17,20
+Tokio Marine Life,2026Q3,npm,0.072454,19,20
+Dhipaya Life,2026Q3,npm,0.204618,15,20
+Southeast Life,2026Q3,npm,0.304926,8,20
+Samsung Life,2026Q3,npm,0.244126,12,20
+T Life,2026Q3,npm,0.398946,3,20
+Rabbit Life,2026Q3,npm,0.06051,20,20
+BUI Life,2026Q3,npm,0.120912,16,20
+Phillip Life,2026Q3,npm,1.777653,1,20
+Saha Life,2026Q3,npm,0.286551,11,20
+AIA Thailand,2026Q3,current_loss_ratio,0.62776,12,20
+Thai Life,2026Q3,current_loss_ratio,0.723338,9,20
+Muang Thai Life,2026Q3,current_loss_ratio,0.779301,4,20
+Allianz Ayudhya,2026Q3,current_loss_ratio,0.555133,15,20
+FWD Thailand,2026Q3,current_loss_ratio,0.496436,17,20
+Krungthai-AXA Life,2026Q3,current_loss_ratio,0.763763,5,20
+Bangkok Life,2026Q3,current_loss_ratio,0.762627,6,20
+Prudential Life,2026Q3,current_loss_ratio,0.447932,18,20
+Generali Life,2026Q3,current_loss_ratio,0.531825,16,20
+Ocean Life,2026Q3,current_loss_ratio,0.786248,3,20
+CHUBB Life,2026Q3,current_loss_ratio,0.71859,10,20
+Tokio Marine Life,2026Q3,current_loss_ratio,0.739566,7,20
+Dhipaya Life,2026Q3,current_loss_ratio,0.713741,11,20
+Southeast Life,2026Q3,current_loss_ratio,0.725012,8,20
+Samsung Life,2026Q3,current_loss_ratio,0.371278,20,20
+T Life,2026Q3,current_loss_ratio,0.420947,19,20
+Rabbit Life,2026Q3,current_loss_ratio,0.599636,13,20
+BUI Life,2026Q3,current_loss_ratio,0.869605,2,20
+Phillip Life,2026Q3,current_loss_ratio,0.906492,1,20
+Saha Life,2026Q3,current_loss_ratio,0.590436,14,20
+AIA Thailand,2026Q3,csm_release_share,0.138185,12,20
+Thai Life,2026Q3,csm_release_share,0.303292,2,20
+Muang Thai Life,2026Q3,csm_release_share,0.230092,8,20
+Allianz Ayudhya,2026Q3,csm_release_share,0.339462,1,20
+FWD Thailand,2026Q3,csm_release_share,0.289046,4,20
+Krungthai-AXA Life,2026Q3,csm_release_share,0.22863,9,20
+Bangkok Life,2026Q3,csm_release_share,0.290668,3,20
+Prudential Life,2026Q3,csm_release_share,0.209453,10,20
+Generali Life,2026Q3,csm_release_share,0.068559,19,20
+Ocean Life,2026Q3,csm_release_share,0.208309,11,20
+CHUBB Life,2026Q3,csm_release_share,0.046817,20,20
+Tokio Marine Life,2026Q3,csm_release_share,0.135073,13,20
+Dhipaya Life,2026Q3,csm_release_share,0.132861,14,20
+Southeast Life,2026Q3,csm_release_share,0.25835,6,20
+Samsung Life,2026Q3,csm_release_share,0.288415,5,20
+T Life,2026Q3,csm_release_share,0.120892,15,20
+Rabbit Life,2026Q3,csm_release_share,0.246406,7,20
+BUI Life,2026Q3,csm_release_share,0.114312,16,20
+Phillip Life,2026Q3,csm_release_share,0.109435,17,20
+Saha Life,2026Q3,csm_release_share,0.089355,18,20
+AIA Thailand,2026Q3,csm_growth,0.039467,11,20
+Thai Life,2026Q3,csm_growth,0.013663,16,20
+Muang Thai Life,2026Q3,csm_growth,0.100366,7,20
+Allianz Ayudhya,2026Q3,csm_growth,-0.000725,18,20
+FWD Thailand,2026Q3,csm_growth,0.135434,6,20
+Krungthai-AXA Life,2026Q3,csm_growth,0.012689,17,20
+Bangkok Life,2026Q3,csm_growth,0.038858,12,20
+Prudential Life,2026Q3,csm_growth,0.158045,5,20
+Generali Life,2026Q3,csm_growth,0.02671,14,20
+Ocean Life,2026Q3,csm_growth,-0.080326,20,20
+CHUBB Life,2026Q3,csm_growth,0.327504,3,20
+Tokio Marine Life,2026Q3,csm_growth,0.080647,10,20
+Dhipaya Life,2026Q3,csm_growth,0.089809,8,20
+Southeast Life,2026Q3,csm_growth,0.017001,15,20
+Samsung Life,2026Q3,csm_growth,0.087633,9,20
+T Life,2026Q3,csm_growth,0.700165,2,20
+Rabbit Life,2026Q3,csm_growth,-0.011799,19,20
+BUI Life,2026Q3,csm_growth,1.991079,1,20
+Phillip Life,2026Q3,csm_growth,0.035066,13,20
+Saha Life,2026Q3,csm_growth,0.162209,4,20
+AIA Thailand,2026Q3,csm_release_amount,9862,1,20
+Thai Life,2026Q3,csm_release_amount,8250.726,2,20
+Muang Thai Life,2026Q3,csm_release_amount,5294.468,5,20
+Allianz Ayudhya,2026Q3,csm_release_amount,7282.861,3,20
+FWD Thailand,2026Q3,csm_release_amount,5965.122,4,20
+Krungthai-AXA Life,2026Q3,csm_release_amount,4295.272,6,20
+Bangkok Life,2026Q3,csm_release_amount,2844.834,7,20
+Prudential Life,2026Q3,csm_release_amount,2201.655,8,20
+Generali Life,2026Q3,csm_release_amount,454.022,13,20
+Ocean Life,2026Q3,csm_release_amount,901.44,9,20
+CHUBB Life,2026Q3,csm_release_amount,212.344153,15,20
+Tokio Marine Life,2026Q3,csm_release_amount,582.355202,12,20
+Dhipaya Life,2026Q3,csm_release_amount,397.172,14,20
+Southeast Life,2026Q3,csm_release_amount,729.07,10,20
+Samsung Life,2026Q3,csm_release_amount,617.81,11,20
+T Life,2026Q3,csm_release_amount,41.329,18,20
+Rabbit Life,2026Q3,csm_release_amount,56.271,17,20
+BUI Life,2026Q3,csm_release_amount,34.654497,19,20
+Phillip Life,2026Q3,csm_release_amount,56.956,16,20
+Saha Life,2026Q3,csm_release_amount,29.486312,20,20
+AIA Thailand,2026Q3,release_ratio,0.06171,20,20
+Thai Life,2026Q3,release_ratio,0.108788,14,20
+Muang Thai Life,2026Q3,release_ratio,0.08622,17,20
+Allianz Ayudhya,2026Q3,release_ratio,0.12051,9,20
+FWD Thailand,2026Q3,release_ratio,0.120765,7,20
+Krungthai-AXA Life,2026Q3,release_ratio,0.120579,8,20
+Bangkok Life,2026Q3,release_ratio,0.07781,19,20
+Prudential Life,2026Q3,release_ratio,0.109092,13,20
+Generali Life,2026Q3,release_ratio,0.163462,4,20
+Ocean Life,2026Q3,release_ratio,0.115341,10,20
+CHUBB Life,2026Q3,release_ratio,0.082659,18,20
+Tokio Marine Life,2026Q3,release_ratio,0.094591,16,20
+Dhipaya Life,2026Q3,release_ratio,0.112667,11,20
+Southeast Life,2026Q3,release_ratio,0.141372,5,20
+Samsung Life,2026Q3,release_ratio,0.132415,6,20
+T Life,2026Q3,release_ratio,0.231896,2,20
+Rabbit Life,2026Q3,release_ratio,0.111589,12,20
+BUI Life,2026Q3,release_ratio,0.828771,1,20
+Phillip Life,2026Q3,release_ratio,0.096366,15,20
+Saha Life,2026Q3,release_ratio,0.175115,3,20
+AIA Thailand,2026Q3,nb_to_release,1.655749,8,20
+Thai Life,2026Q3,nb_to_release,0.922502,15,20
+Muang Thai Life,2026Q3,nb_to_release,1.725985,7,20
+Allianz Ayudhya,2026Q3,nb_to_release,0.677117,18,20
+FWD Thailand,2026Q3,nb_to_release,1.94151,6,20
+Krungthai-AXA Life,2026Q3,nb_to_release,1.259777,11,20
+Bangkok Life,2026Q3,nb_to_release,1.213571,12,20
+Prudential Life,2026Q3,nb_to_release,2.447765,5,20
+Generali Life,2026Q3,nb_to_release,1.492635,10,20
+Ocean Life,2026Q3,nb_to_release,0.501632,19,20
+CHUBB Life,2026Q3,nb_to_release,6.660527,1,20
+Tokio Marine Life,2026Q3,nb_to_release,1.140812,14,20
+Dhipaya Life,2026Q3,nb_to_release,1.568149,9,20
+Southeast Life,2026Q3,nb_to_release,0.86316,16,20
+Samsung Life,2026Q3,nb_to_release,2.830953,3,20
+T Life,2026Q3,nb_to_release,2.753273,4,20
+Rabbit Life,2026Q3,nb_to_release,6.153756,2,20
+BUI Life,2026Q3,nb_to_release,1.199909,13,20
+Phillip Life,2026Q3,nb_to_release,0.751879,17,20
+Saha Life,2026Q3,nb_to_release,0.072829,20,20
+AIA Thailand,2026Q3,csm_adj_ratio,-0.016927,14,20
+Thai Life,2026Q3,csm_adj_ratio,-0.002826,12,20
+Muang Thai Life,2026Q3,csm_adj_ratio,0.017809,6,20
+Allianz Ayudhya,2026Q3,csm_adj_ratio,0.006032,9,20
+FWD Thailand,2026Q3,csm_adj_ratio,0.005762,10,20
+Krungthai-AXA Life,2026Q3,csm_adj_ratio,-0.032492,15,20
+Bangkok Life,2026Q3,csm_adj_ratio,0.000806,11,20
+Prudential Life,2026Q3,csm_adj_ratio,-0.008862,13,20
+Generali Life,2026Q3,csm_adj_ratio,-0.106633,17,20
+Ocean Life,2026Q3,csm_adj_ratio,-0.057154,16,20
+CHUBB Life,2026Q3,csm_adj_ratio,-0.120682,19,20
+Tokio Marine Life,2026Q3,csm_adj_ratio,0.034254,3,20
+Dhipaya Life,2026Q3,csm_adj_ratio,0.008297,8,20
+Southeast Life,2026Q3,csm_adj_ratio,0.008594,7,20
+Samsung Life,2026Q3,csm_adj_ratio,-0.11204,18,20
+T Life,2026Q3,csm_adj_ratio,0.020997,5,20
+Rabbit Life,2026Q3,csm_adj_ratio,-0.316631,20,20
+BUI Life,2026Q3,csm_adj_ratio,0.12861,2,20
+Phillip Life,2026Q3,csm_adj_ratio,0.027481,4,20
+Saha Life,2026Q3,csm_adj_ratio,0.290951,1,20
+AIA Thailand,2026Q3,net_inv_ratio,0.281528,12,20
+Thai Life,2026Q3,net_inv_ratio,0.159719,18,20
+Muang Thai Life,2026Q3,net_inv_ratio,0.327439,7,20
+Allianz Ayudhya,2026Q3,net_inv_ratio,0.015387,19,20
+FWD Thailand,2026Q3,net_inv_ratio,0.196988,16,20
+Krungthai-AXA Life,2026Q3,net_inv_ratio,0.220736,15,20
+Bangkok Life,2026Q3,net_inv_ratio,0.296259,10,20
+Prudential Life,2026Q3,net_inv_ratio,0.238731,14,20
+Generali Life,2026Q3,net_inv_ratio,0.185446,17,20
+Ocean Life,2026Q3,net_inv_ratio,0.289249,11,20
+CHUBB Life,2026Q3,net_inv_ratio,0.7293,4,20
+Tokio Marine Life,2026Q3,net_inv_ratio,-0.091513,20,20
+Dhipaya Life,2026Q3,net_inv_ratio,0.324612,8,20
+Southeast Life,2026Q3,net_inv_ratio,0.32279,9,20
+Samsung Life,2026Q3,net_inv_ratio,0.246265,13,20
+T Life,2026Q3,net_inv_ratio,0.550795,5,20
+Rabbit Life,2026Q3,net_inv_ratio,0.796956,2,20
+BUI Life,2026Q3,net_inv_ratio,0.769232,3,20
+Phillip Life,2026Q3,net_inv_ratio,0.877067,1,20
+Saha Life,2026Q3,net_inv_ratio,0.425485,6,20
+AIA Thailand,2026Q3,oci_total,-5329,16,20
+Thai Life,2026Q3,oci_total,-26497.323,20,20
+Muang Thai Life,2026Q3,oci_total,1688.96,1,20
+Allianz Ayudhya,2026Q3,oci_total,-5793.19,17,20
+FWD Thailand,2026Q3,oci_total,-17136.709,19,20
+Krungthai-AXA Life,2026Q3,oci_total,-5170.83,14,20
+Bangkok Life,2026Q3,oci_total,-5175.098,15,20
+Prudential Life,2026Q3,oci_total,-10384.355,18,20
+Generali Life,2026Q3,oci_total,-653.869303,9,20
+Ocean Life,2026Q3,oci_total,-1673.195,11,20
+CHUBB Life,2026Q3,oci_total,-1190.925528,10,20
+Tokio Marine Life,2026Q3,oci_total,-2476.499605,13,20
+Dhipaya Life,2026Q3,oci_total,-562.205319,8,20
+Southeast Life,2026Q3,oci_total,81.553,3,20
+Samsung Life,2026Q3,oci_total,-1724.297193,12,20
+T Life,2026Q3,oci_total,70.807133,4,20
+Rabbit Life,2026Q3,oci_total,-288.550076,7,20
+BUI Life,2026Q3,oci_total,11.468786,5,20
+Phillip Life,2026Q3,oci_total,155.838682,2,20
+Saha Life,2026Q3,oci_total,-173.82404,6,20
+AIA Thailand,2026Q3,oci_ratio,-0.064947,6,20
+Thai Life,2026Q3,oci_ratio,-0.171528,13,20
+Muang Thai Life,2026Q3,oci_ratio,0.012634,4,20
+Allianz Ayudhya,2026Q3,oci_ratio,-0.293589,18,20
+FWD Thailand,2026Q3,oci_ratio,-0.235001,15,20
+Krungthai-AXA Life,2026Q3,oci_ratio,-0.162673,12,20
+Bangkok Life,2026Q3,oci_ratio,-0.093771,9,20
+Prudential Life,2026Q3,oci_ratio,-0.36333,20,20
+Generali Life,2026Q3,oci_ratio,-0.187517,14,20
+Ocean Life,2026Q3,oci_ratio,-0.072095,7,20
+CHUBB Life,2026Q3,oci_ratio,-0.120735,10,20
+Tokio Marine Life,2026Q3,oci_ratio,-0.246309,16,20
+Dhipaya Life,2026Q3,oci_ratio,-0.093424,8,20
+Southeast Life,2026Q3,oci_ratio,0.008568,5,20
+Samsung Life,2026Q3,oci_ratio,-0.351857,19,20
+T Life,2026Q3,oci_ratio,0.066313,1,20
+Rabbit Life,2026Q3,oci_ratio,-0.272308,17,20
+BUI Life,2026Q3,oci_ratio,0.025873,3,20
+Phillip Life,2026Q3,oci_ratio,0.039729,2,20
+Saha Life,2026Q3,oci_ratio,-0.149217,11,20
+AIA Thailand,2026Q3,oci_offset,0.944982,2,18
+Thai Life,2026Q3,oci_offset,0.309519,16,18
+Muang Thai Life,2026Q3,oci_offset,0.791773,4,18
+Allianz Ayudhya,2026Q3,oci_offset,0.584418,10,18
+FWD Thailand,2026Q3,oci_offset,0.534585,13,18
+Krungthai-AXA Life,2026Q3,oci_offset,0.832099,3,18
+Bangkok Life,2026Q3,oci_offset,0.557512,11,18
+Prudential Life,2026Q3,oci_offset,0.630433,8,18
+Generali Life,2026Q3,oci_offset,0.440217,15,18
+Ocean Life,2026Q3,oci_offset,0.765334,5,18
+CHUBB Life,2026Q3,oci_offset,0.598286,9,18
+Tokio Marine Life,2026Q3,oci_offset,0.717745,6,18
+Dhipaya Life,2026Q3,oci_offset,0.651083,7,18
+Southeast Life,2026Q3,oci_offset,0.54547,12,18
+Samsung Life,2026Q3,oci_offset,0.444179,14,18
+Rabbit Life,2026Q3,oci_offset,0.304408,17,18
+Phillip Life,2026Q3,oci_offset,1.009852,1,18
+Saha Life,2026Q3,oci_offset,0.23505,18,18
+AIA Thailand,2026Q3,nb_csm_margin,0.170103,3,20
+Thai Life,2026Q3,nb_csm_margin,0.168297,4,20
+Muang Thai Life,2026Q3,nb_csm_margin,0.131006,10,20
+Allianz Ayudhya,2026Q3,nb_csm_margin,0.145218,6,20
+FWD Thailand,2026Q3,nb_csm_margin,0.153402,5,20
+Krungthai-AXA Life,2026Q3,nb_csm_margin,0.124226,12,20
+Bangkok Life,2026Q3,nb_csm_margin,0.133313,8,20
+Prudential Life,2026Q3,nb_csm_margin,0.106951,13,20
+Generali Life,2026Q3,nb_csm_margin,0.081125,17,20
+Ocean Life,2026Q3,nb_csm_margin,0.104901,14,20
+CHUBB Life,2026Q3,nb_csm_margin,0.14246,7,20
+Tokio Marine Life,2026Q3,nb_csm_margin,0.175195,2,20
+Dhipaya Life,2026Q3,nb_csm_margin,0.064594,18,20
+Southeast Life,2026Q3,nb_csm_margin,0.082664,16,20
+Samsung Life,2026Q3,nb_csm_margin,0.131855,9,20
+T Life,2026Q3,nb_csm_margin,0.038165,19,20
+Rabbit Life,2026Q3,nb_csm_margin,0.301871,1,20
+BUI Life,2026Q3,nb_csm_margin,0.128402,11,20
+Phillip Life,2026Q3,nb_csm_margin,0.097956,15,20
+Saha Life,2026Q3,nb_csm_margin,0.004769,20,20
+AIA Thailand,2026Q3,acq_cost_ratio,0.171988,6,19
+Thai Life,2026Q3,acq_cost_ratio,0.171432,7,19
+Muang Thai Life,2026Q3,acq_cost_ratio,0.098637,16,19
+Allianz Ayudhya,2026Q3,acq_cost_ratio,0.149354,9,19
+FWD Thailand,2026Q3,acq_cost_ratio,0.135926,11,19
+Krungthai-AXA Life,2026Q3,acq_cost_ratio,0.125429,13,19
+Bangkok Life,2026Q3,acq_cost_ratio,0.080373,18,19
+Prudential Life,2026Q3,acq_cost_ratio,0.188671,4,19
+Generali Life,2026Q3,acq_cost_ratio,0.381078,1,19
+Ocean Life,2026Q3,acq_cost_ratio,0.100897,15,19
+CHUBB Life,2026Q3,acq_cost_ratio,0.164588,8,19
+Tokio Marine Life,2026Q3,acq_cost_ratio,0.137322,10,19
+Dhipaya Life,2026Q3,acq_cost_ratio,0.127919,12,19
+Southeast Life,2026Q3,acq_cost_ratio,0.183847,5,19
+Samsung Life,2026Q3,acq_cost_ratio,0.220559,3,19
+T Life,2026Q3,acq_cost_ratio,0.092424,17,19
+Rabbit Life,2026Q3,acq_cost_ratio,0.118339,14,19
+Phillip Life,2026Q3,acq_cost_ratio,0.042598,19,19
+Saha Life,2026Q3,acq_cost_ratio,0.250876,2,19
+AIA Thailand,2026Q3,nb_claims_ratio,0.642919,16,19
+Thai Life,2026Q3,nb_claims_ratio,0.626622,17,19
+Muang Thai Life,2026Q3,nb_claims_ratio,0.747515,7,19
+Allianz Ayudhya,2026Q3,nb_claims_ratio,0.676443,12,19
+FWD Thailand,2026Q3,nb_claims_ratio,0.701523,10,19
+Krungthai-AXA Life,2026Q3,nb_claims_ratio,0.740036,8,19
+Bangkok Life,2026Q3,nb_claims_ratio,0.773504,5,19
+Prudential Life,2026Q3,nb_claims_ratio,0.696554,11,19
+Generali Life,2026Q3,nb_claims_ratio,0.527171,19,19
+Ocean Life,2026Q3,nb_claims_ratio,0.754808,6,19
+CHUBB Life,2026Q3,nb_claims_ratio,0.660543,13,19
+Tokio Marine Life,2026Q3,nb_claims_ratio,0.656424,14,19
+Dhipaya Life,2026Q3,nb_claims_ratio,0.804397,4,19
+Southeast Life,2026Q3,nb_claims_ratio,0.73027,9,19
+Samsung Life,2026Q3,nb_claims_ratio,0.643207,15,19
+T Life,2026Q3,nb_claims_ratio,0.872263,2,19
+Rabbit Life,2026Q3,nb_claims_ratio,0.55397,18,19
+Phillip Life,2026Q3,nb_claims_ratio,0.843191,3,19
+Saha Life,2026Q3,nb_claims_ratio,0.89552,1,19
+AIA Thailand,2026Q3,onerous_ratio,0.000061,18,20
+Thai Life,2026Q3,onerous_ratio,0.001636,15,20
+Muang Thai Life,2026Q3,onerous_ratio,0.016356,9,20
+Allianz Ayudhya,2026Q3,onerous_ratio,0,20,20
+FWD Thailand,2026Q3,onerous_ratio,0.000993,17,20
+Krungthai-AXA Life,2026Q3,onerous_ratio,0.00425,13,20
+Bangkok Life,2026Q3,onerous_ratio,0.010192,11,20
+Prudential Life,2026Q3,onerous_ratio,0.00148,16,20
+Generali Life,2026Q3,onerous_ratio,0,19,20
+Ocean Life,2026Q3,onerous_ratio,0.011632,10,20
+CHUBB Life,2026Q3,onerous_ratio,0.047059,7,20
+Tokio Marine Life,2026Q3,onerous_ratio,0.00329,14,20
+Dhipaya Life,2026Q3,onerous_ratio,0.23685,4,20
+Southeast Life,2026Q3,onerous_ratio,0.279267,3,20
+Samsung Life,2026Q3,onerous_ratio,0.039113,8,20
+T Life,2026Q3,onerous_ratio,0.357641,2,20
+Rabbit Life,2026Q3,onerous_ratio,0.004346,12,20
+BUI Life,2026Q3,onerous_ratio,0.062556,6,20
+Phillip Life,2026Q3,onerous_ratio,0.145619,5,20
+Saha Life,2026Q3,onerous_ratio,47.696147,1,20
+AIA Thailand,2026Q3,rev_share,0.307312,1,20
+Thai Life,2026Q3,rev_share,0.11714,2,20
+Muang Thai Life,2026Q3,rev_share,0.099082,3,20
+Allianz Ayudhya,2026Q3,rev_share,0.092382,4,20
+FWD Thailand,2026Q3,rev_share,0.088864,5,20
+Krungthai-AXA Life,2026Q3,rev_share,0.080897,6,20
+Bangkok Life,2026Q3,rev_share,0.042144,8,20
+Prudential Life,2026Q3,rev_share,0.045262,7,20
+Generali Life,2026Q3,rev_share,0.028516,9,20
+Ocean Life,2026Q3,rev_share,0.018634,11,20
+CHUBB Life,2026Q3,rev_share,0.01953,10,20
+Tokio Marine Life,2026Q3,rev_share,0.018565,12,20
+Dhipaya Life,2026Q3,rev_share,0.012872,13,20
+Southeast Life,2026Q3,rev_share,0.012152,14,20
+Samsung Life,2026Q3,rev_share,0.009224,15,20
+T Life,2026Q3,rev_share,0.001472,17,20
+Rabbit Life,2026Q3,rev_share,0.000983,20,20
+BUI Life,2026Q3,rev_share,0.001305,19,20
+Phillip Life,2026Q3,rev_share,0.002241,16,20
+Saha Life,2026Q3,rev_share,0.001421,18,20
+AIA Thailand,2026Q3,csm_share,0.307399,1,20
+Thai Life,2026Q3,csm_share,0.140482,2,20
+Muang Thai Life,2026Q3,csm_share,0.11584,3,20
+Allianz Ayudhya,2026Q3,csm_share,0.11087,4,20
+FWD Thailand,2026Q3,csm_share,0.090599,5,20
+Krungthai-AXA Life,2026Q3,csm_share,0.065347,7,20
+Bangkok Life,2026Q3,csm_share,0.069436,6,20
+Prudential Life,2026Q3,csm_share,0.037373,8,20
+Generali Life,2026Q3,csm_share,0.004915,14,20
+Ocean Life,2026Q3,csm_share,0.014399,9,20
+CHUBB Life,2026Q3,csm_share,0.00486,15,20
+Tokio Marine Life,2026Q3,csm_share,0.011536,10,20
+Dhipaya Life,2026Q3,csm_share,0.006509,13,20
+Southeast Life,2026Q3,csm_share,0.009298,11,20
+Samsung Life,2026Q3,csm_share,0.008476,12,20
+T Life,2026Q3,csm_share,0.000297,18,20
+Rabbit Life,2026Q3,csm_share,0.000932,17,20
+BUI Life,2026Q3,csm_share,0.000032,20,20
+Phillip Life,2026Q3,csm_share,0.001106,16,20
+Saha Life,2026Q3,csm_share,0.000295,19,20
+AIA Thailand,2026Q3,nb_csm_share,0.231289,1,20
+Thai Life,2026Q3,nb_csm_share,0.107809,4,20
+Muang Thai Life,2026Q3,nb_csm_share,0.129436,3,20
+Allianz Ayudhya,2026Q3,nb_csm_share,0.069849,7,20
+FWD Thailand,2026Q3,nb_csm_share,0.164041,2,20
+Krungthai-AXA Life,2026Q3,nb_csm_share,0.076644,5,20
+Bangkok Life,2026Q3,nb_csm_share,0.048901,8,20
+Prudential Life,2026Q3,nb_csm_share,0.076333,6,20
+Generali Life,2026Q3,nb_csm_share,0.009599,11,20
+Ocean Life,2026Q3,nb_csm_share,0.006405,15,20
+CHUBB Life,2026Q3,nb_csm_share,0.020033,10,20
+Tokio Marine Life,2026Q3,nb_csm_share,0.00941,12,20
+Dhipaya Life,2026Q3,nb_csm_share,0.008822,14,20
+Southeast Life,2026Q3,nb_csm_share,0.008914,13,20
+Samsung Life,2026Q3,nb_csm_share,0.024773,9,20
+T Life,2026Q3,nb_csm_share,0.001612,17,20
+Rabbit Life,2026Q3,nb_csm_share,0.004905,16,20
+BUI Life,2026Q3,nb_csm_share,0.000589,19,20
+Phillip Life,2026Q3,nb_csm_share,0.000607,18,20
+Saha Life,2026Q3,nb_csm_share,0.00003,20,20
+AIA Thailand,2026Q3,pbt_share,0.252125,1,20
+Thai Life,2026Q3,pbt_share,0.137714,2,20
+Muang Thai Life,2026Q3,pbt_share,0.117292,3,20
+Allianz Ayudhya,2026Q3,pbt_share,0.097902,5,20
+FWD Thailand,2026Q3,pbt_share,0.111414,4,20
+Krungthai-AXA Life,2026Q3,pbt_share,0.083953,6,20
+Bangkok Life,2026Q3,pbt_share,0.072037,7,20
+Prudential Life,2026Q3,pbt_share,0.037949,8,20
+Generali Life,2026Q3,pbt_share,0.007948,14,20
+Ocean Life,2026Q3,pbt_share,0.021816,9,20
+CHUBB Life,2026Q3,pbt_share,0.006183,15,20
+Tokio Marine Life,2026Q3,pbt_share,0.004816,16,20
+Dhipaya Life,2026Q3,pbt_share,0.009525,13,20
+Southeast Life,2026Q3,pbt_share,0.013095,11,20
+Samsung Life,2026Q3,pbt_share,0.009626,12,20
+T Life,2026Q3,pbt_share,0.001611,17,20
+Rabbit Life,2026Q3,pbt_share,0.000198,20,20
+BUI Life,2026Q3,pbt_share,0.000492,19,20
+Phillip Life,2026Q3,pbt_share,0.013384,10,20
+Saha Life,2026Q3,pbt_share,0.00092,18,20
+AIA Thailand,2025Q3,insurance_revenue,68305,1,19
+Thai Life,2025Q3,insurance_revenue,27157.348,2,19
+Muang Thai Life,2025Q3,insurance_revenue,22952.83,3,19
+Allianz Ayudhya,2025Q3,insurance_revenue,20313.357,4,19
+FWD Thailand,2025Q3,insurance_revenue,20025.075,5,19
+Krungthai-AXA Life,2025Q3,insurance_revenue,18315.046,6,19
+Bangkok Life,2025Q3,insurance_revenue,9787.809,7,19
+Prudential Life,2025Q3,insurance_revenue,9596.379,8,19
+Generali Life,2025Q3,insurance_revenue,5517.132823,9,19
+Ocean Life,2025Q3,insurance_revenue,4385.276,10,19
+CHUBB Life,2025Q3,insurance_revenue,3939.276717,12,19
+Tokio Marine Life,2025Q3,insurance_revenue,4148.981931,11,19
+Dhipaya Life,2025Q3,insurance_revenue,2826.213412,13,19
+Southeast Life,2025Q3,insurance_revenue,2667.354,14,19
+Samsung Life,2025Q3,insurance_revenue,1673.994,15,19
+T Life,2025Q3,insurance_revenue,338.584265,18,19
+BUI Life,2025Q3,insurance_revenue,35.190894,19,19
+Phillip Life,2025Q3,insurance_revenue,353.401263,16,19
+Saha Life,2025Q3,insurance_revenue,344.978017,17,19
+AIA Thailand,2025Q3,net_profit,9121,2,19
+Thai Life,2025Q3,net_profit,9344.277,1,19
+Muang Thai Life,2025Q3,net_profit,7608.975,3,19
+Allianz Ayudhya,2025Q3,net_profit,6097.945,6,19
+FWD Thailand,2025Q3,net_profit,7412.796,4,19
+Krungthai-AXA Life,2025Q3,net_profit,6438.45,5,19
+Bangkok Life,2025Q3,net_profit,5622.625,7,19
+Prudential Life,2025Q3,net_profit,-366.799,19,19
+Generali Life,2025Q3,net_profit,572.157022,11,19
+Ocean Life,2025Q3,net_profit,2168.208,8,19
+CHUBB Life,2025Q3,net_profit,295.754492,14,19
+Tokio Marine Life,2025Q3,net_profit,465.376063,13,19
+Dhipaya Life,2025Q3,net_profit,261.516382,15,19
+Southeast Life,2025Q3,net_profit,1207.994,9,19
+Samsung Life,2025Q3,net_profit,521.487,12,19
+T Life,2025Q3,net_profit,99.382942,17,19
+BUI Life,2025Q3,net_profit,3.661624,18,19
+Phillip Life,2025Q3,net_profit,623.802782,10,19
+Saha Life,2025Q3,net_profit,115.807767,16,19
+AIA Thailand,2025Q3,csm_close,195191,1,19
+Thai Life,2025Q3,csm_close,90445.254,2,19
+Muang Thai Life,2025Q3,csm_close,68297.03,4,19
+Allianz Ayudhya,2025Q3,csm_close,72713.778,3,19
+FWD Thailand,2025Q3,csm_close,51790.729,5,19
+Krungthai-AXA Life,2025Q3,csm_close,39353.476,7,19
+Bangkok Life,2025Q3,csm_close,41054.022,6,19
+Prudential Life,2025Q3,csm_close,19508.297,8,19
+Generali Life,2025Q3,csm_close,3448.319,14,19
+Ocean Life,2025Q3,csm_close,11037.769,9,19
+CHUBB Life,2025Q3,csm_close,1985.859957,15,19
+Tokio Marine Life,2025Q3,csm_close,9119.790413,10,19
+Dhipaya Life,2025Q3,csm_close,4089.959435,13,19
+Southeast Life,2025Q3,csm_close,6347.128,11,19
+Samsung Life,2025Q3,csm_close,5042.162,12,19
+T Life,2025Q3,csm_close,129.797,18,19
+BUI Life,2025Q3,csm_close,4.785048,19,19
+Phillip Life,2025Q3,csm_close,711.478,16,19
+Saha Life,2025Q3,csm_close,281.422324,17,19
+AIA Thailand,2025Q3,nb_csm,14840,1,19
+Thai Life,2025Q3,nb_csm,9514.229,3,19
+Muang Thai Life,2025Q3,nb_csm,6408.919,4,19
+Allianz Ayudhya,2025Q3,nb_csm,5649.772,5,19
+FWD Thailand,2025Q3,nb_csm,10244.091,2,19
+Krungthai-AXA Life,2025Q3,nb_csm,3623.379,6,19
+Bangkok Life,2025Q3,nb_csm,2666.986,7,19
+Prudential Life,2025Q3,nb_csm,2100.069,8,19
+Generali Life,2025Q3,nb_csm,586.153,13,19
+Ocean Life,2025Q3,nb_csm,465.627,15,19
+CHUBB Life,2025Q3,nb_csm,1155.032082,9,19
+Tokio Marine Life,2025Q3,nb_csm,857.172323,11,19
+Dhipaya Life,2025Q3,nb_csm,708.342983,12,19
+Southeast Life,2025Q3,nb_csm,494.742,14,19
+Samsung Life,2025Q3,nb_csm,1060.726,10,19
+T Life,2025Q3,nb_csm,10.55,17,19
+BUI Life,2025Q3,nb_csm,3.193234,19,19
+Phillip Life,2025Q3,nb_csm,130.607,16,19
+Saha Life,2025Q3,nb_csm,3.522123,18,19
+AIA Thailand,2025Q3,nb_pv_premium,96349,1,19
+Thai Life,2025Q3,nb_pv_premium,63249.081,4,19
+Muang Thai Life,2025Q3,nb_pv_premium,65046.097,3,19
+Allianz Ayudhya,2025Q3,nb_pv_premium,43406.628,5,19
+FWD Thailand,2025Q3,nb_pv_premium,77636.691,2,19
+Krungthai-AXA Life,2025Q3,nb_pv_premium,40788.973,6,19
+Bangkok Life,2025Q3,nb_pv_premium,29656.33,8,19
+Prudential Life,2025Q3,nb_pv_premium,37769.108,7,19
+Generali Life,2025Q3,nb_pv_premium,7926.879,12,19
+Ocean Life,2025Q3,nb_pv_premium,4620.016,15,19
+CHUBB Life,2025Q3,nb_pv_premium,9058.280848,11,19
+Tokio Marine Life,2025Q3,nb_pv_premium,6309.256397,14,19
+Dhipaya Life,2025Q3,nb_pv_premium,9363.443555,10,19
+Southeast Life,2025Q3,nb_pv_premium,6471.734,13,19
+Samsung Life,2025Q3,nb_pv_premium,10564.704,9,19
+T Life,2025Q3,nb_pv_premium,1272.158,17,19
+BUI Life,2025Q3,nb_pv_premium,99.776843,19,19
+Phillip Life,2025Q3,nb_pv_premium,1416.904,16,19
+Saha Life,2025Q3,nb_pv_premium,564.025896,18,19
+AIA Thailand,2025Q3,isr_gross,15652,1,19
+Thai Life,2025Q3,isr_gross,10138.352,2,19
+Muang Thai Life,2025Q3,isr_gross,6418.936,4,19
+Allianz Ayudhya,2025Q3,isr_gross,8519.275,3,19
+FWD Thailand,2025Q3,isr_gross,5868.556,6,19
+Krungthai-AXA Life,2025Q3,isr_gross,6136.994,5,19
+Bangkok Life,2025Q3,isr_gross,3156.297,7,19
+Prudential Life,2025Q3,isr_gross,1642.214,8,19
+Generali Life,2025Q3,isr_gross,916.337559,12,19
+Ocean Life,2025Q3,isr_gross,1572.432,9,19
+CHUBB Life,2025Q3,isr_gross,937.49034,11,19
+Tokio Marine Life,2025Q3,isr_gross,1134.734679,10,19
+Dhipaya Life,2025Q3,isr_gross,50.423423,17,19
+Southeast Life,2025Q3,isr_gross,908.797,13,19
+Samsung Life,2025Q3,isr_gross,548.464,14,19
+T Life,2025Q3,isr_gross,97.67358,16,19
+BUI Life,2025Q3,isr_gross,1.738678,19,19
+Phillip Life,2025Q3,isr_gross,11.590996,18,19
+Saha Life,2025Q3,isr_gross,108.102365,15,19
+AIA Thailand,2025Q3,net_inv_result,4415,3,19
+Thai Life,2025Q3,net_inv_result,2528.193,6,19
+Muang Thai Life,2025Q3,net_inv_result,6022.816,1,19
+Allianz Ayudhya,2025Q3,net_inv_result,-88.88,18,19
+FWD Thailand,2025Q3,net_inv_result,4572.479,2,19
+Krungthai-AXA Life,2025Q3,net_inv_result,2642.264,5,19
+Bangkok Life,2025Q3,net_inv_result,3491.558,4,19
+Prudential Life,2025Q3,net_inv_result,-1651.68,19,19
+Generali Life,2025Q3,net_inv_result,116.222434,14,19
+Ocean Life,2025Q3,net_inv_result,1507.148,7,19
+CHUBB Life,2025Q3,net_inv_result,400.342644,11,19
+Tokio Marine Life,2025Q3,net_inv_result,117.142901,13,19
+Dhipaya Life,2025Q3,net_inv_result,408.016184,10,19
+Southeast Life,2025Q3,net_inv_result,1083.907,8,19
+Samsung Life,2025Q3,net_inv_result,206.481,12,19
+T Life,2025Q3,net_inv_result,95.036183,15,19
+BUI Life,2025Q3,net_inv_result,28.438912,17,19
+Phillip Life,2025Q3,net_inv_result,755.928816,9,19
+Saha Life,2025Q3,net_inv_result,72.772091,16,19
+AIA Thailand,2025Q3,pbt,11385,2,19
+Thai Life,2025Q3,pbt,11585.088,1,19
+Muang Thai Life,2025Q3,pbt,9461.174,3,19
+Allianz Ayudhya,2025Q3,pbt,7590.018,6,19
+FWD Thailand,2025Q3,pbt,9337.959,4,19
+Krungthai-AXA Life,2025Q3,pbt,7967.275,5,19
+Bangkok Life,2025Q3,pbt,6365.364,7,19
+Prudential Life,2025Q3,pbt,-357.117,19,19
+Generali Life,2025Q3,pbt,566.289689,12,19
+Ocean Life,2025Q3,pbt,2538.355,8,19
+CHUBB Life,2025Q3,pbt,404.204292,14,19
+Tokio Marine Life,2025Q3,pbt,560.129727,13,19
+Dhipaya Life,2025Q3,pbt,327.072489,15,19
+Southeast Life,2025Q3,pbt,1473.163,9,19
+Samsung Life,2025Q3,pbt,663.011,11,19
+T Life,2025Q3,pbt,103.354056,17,19
+BUI Life,2025Q3,pbt,3.603393,18,19
+Phillip Life,2025Q3,pbt,745.475458,10,19
+Saha Life,2025Q3,pbt,123.771275,16,19
+AIA Thailand,2025Q3,ism_gross,0.229149,14,19
+Thai Life,2025Q3,ism_gross,0.373319,2,19
+Muang Thai Life,2025Q3,ism_gross,0.279658,11,19
+Allianz Ayudhya,2025Q3,ism_gross,0.419393,1,19
+FWD Thailand,2025Q3,ism_gross,0.29306,9,19
+Krungthai-AXA Life,2025Q3,ism_gross,0.335079,5,19
+Bangkok Life,2025Q3,ism_gross,0.322472,7,19
+Prudential Life,2025Q3,ism_gross,0.171129,15,19
+Generali Life,2025Q3,ism_gross,0.166089,16,19
+Ocean Life,2025Q3,ism_gross,0.358571,3,19
+CHUBB Life,2025Q3,ism_gross,0.237985,13,19
+Tokio Marine Life,2025Q3,ism_gross,0.273497,12,19
+Dhipaya Life,2025Q3,ism_gross,0.017841,19,19
+Southeast Life,2025Q3,ism_gross,0.340711,4,19
+Samsung Life,2025Q3,ism_gross,0.327638,6,19
+T Life,2025Q3,ism_gross,0.288476,10,19
+BUI Life,2025Q3,ism_gross,0.049407,17,19
+Phillip Life,2025Q3,ism_gross,0.032798,18,19
+Saha Life,2025Q3,ism_gross,0.31336,8,19
+AIA Thailand,2025Q3,ism_net,0.145524,14,19
+Thai Life,2025Q3,ism_net,0.374235,2,19
+Muang Thai Life,2025Q3,ism_net,0.263692,10,19
+Allianz Ayudhya,2025Q3,ism_net,0.411492,1,19
+FWD Thailand,2025Q3,ism_net,0.285941,8,19
+Krungthai-AXA Life,2025Q3,ism_net,0.327415,5,19
+Bangkok Life,2025Q3,ism_net,0.31377,7,19
+Prudential Life,2025Q3,ism_net,0.145729,13,19
+Generali Life,2025Q3,ism_net,0.129356,15,19
+Ocean Life,2025Q3,ism_net,0.36388,3,19
+CHUBB Life,2025Q3,ism_net,0.066152,16,19
+Tokio Marine Life,2025Q3,ism_net,0.244136,11,19
+Dhipaya Life,2025Q3,ism_net,0.017066,19,19
+Southeast Life,2025Q3,ism_net,0.337602,4,19
+Samsung Life,2025Q3,ism_net,0.320153,6,19
+T Life,2025Q3,ism_net,0.174656,12,19
+BUI Life,2025Q3,ism_net,0.049407,17,19
+Phillip Life,2025Q3,ism_net,0.019345,18,19
+Saha Life,2025Q3,ism_net,0.273591,9,19
+AIA Thailand,2025Q3,inv_margin,0.064637,15,19
+Thai Life,2025Q3,inv_margin,0.093094,14,19
+Muang Thai Life,2025Q3,inv_margin,0.2624,7,19
+Allianz Ayudhya,2025Q3,inv_margin,-0.004375,18,19
+FWD Thailand,2025Q3,inv_margin,0.228338,8,19
+Krungthai-AXA Life,2025Q3,inv_margin,0.144267,11,19
+Bangkok Life,2025Q3,inv_margin,0.356725,4,19
+Prudential Life,2025Q3,inv_margin,-0.172115,19,19
+Generali Life,2025Q3,inv_margin,0.021066,17,19
+Ocean Life,2025Q3,inv_margin,0.343684,5,19
+CHUBB Life,2025Q3,inv_margin,0.101628,13,19
+Tokio Marine Life,2025Q3,inv_margin,0.028234,16,19
+Dhipaya Life,2025Q3,inv_margin,0.144368,10,19
+Southeast Life,2025Q3,inv_margin,0.40636,3,19
+Samsung Life,2025Q3,inv_margin,0.123346,12,19
+T Life,2025Q3,inv_margin,0.280687,6,19
+BUI Life,2025Q3,inv_margin,0.808133,2,19
+Phillip Life,2025Q3,inv_margin,2.13901,1,19
+Saha Life,2025Q3,inv_margin,0.210947,9,19
+AIA Thailand,2025Q3,other_ratio,-0.043481,6,19
+Thai Life,2025Q3,other_ratio,-0.040738,5,19
+Muang Thai Life,2025Q3,other_ratio,-0.113891,13,19
+Allianz Ayudhya,2025Q3,other_ratio,-0.03347,3,19
+FWD Thailand,2025Q3,other_ratio,-0.047966,10,19
+Krungthai-AXA Life,2025Q3,other_ratio,-0.03667,4,19
+Bangkok Life,2025Q3,other_ratio,-0.02016,2,19
+Prudential Life,2025Q3,other_ratio,-0.010828,1,19
+Generali Life,2025Q3,other_ratio,-0.047779,9,19
+Ocean Life,2025Q3,other_ratio,-0.128728,15,19
+CHUBB Life,2025Q3,other_ratio,-0.065172,12,19
+Tokio Marine Life,2025Q3,other_ratio,-0.137366,16,19
+Dhipaya Life,2025Q3,other_ratio,-0.045706,7,19
+Southeast Life,2025Q3,other_ratio,-0.191669,18,19
+Samsung Life,2025Q3,other_ratio,-0.047434,8,19
+T Life,2025Q3,other_ratio,-0.15009,17,19
+BUI Life,2025Q3,other_ratio,-0.755144,19,19
+Phillip Life,2025Q3,other_ratio,-0.048925,11,19
+Saha Life,2025Q3,other_ratio,-0.125758,14,19
+AIA Thailand,2025Q3,tax_ratio,-0.033145,9,19
+Thai Life,2025Q3,tax_ratio,-0.082512,13,19
+Muang Thai Life,2025Q3,tax_ratio,-0.080696,12,19
+Allianz Ayudhya,2025Q3,tax_ratio,-0.073453,10,19
+FWD Thailand,2025Q3,tax_ratio,-0.096138,17,19
+Krungthai-AXA Life,2025Q3,tax_ratio,-0.083474,14,19
+Bangkok Life,2025Q3,tax_ratio,-0.075884,11,19
+Prudential Life,2025Q3,tax_ratio,-0.001009,3,19
+Generali Life,2025Q3,tax_ratio,0.001063,2,19
+Ocean Life,2025Q3,tax_ratio,-0.084407,15,19
+CHUBB Life,2025Q3,tax_ratio,-0.02753,8,19
+Tokio Marine Life,2025Q3,tax_ratio,-0.022838,5,19
+Dhipaya Life,2025Q3,tax_ratio,-0.023196,7,19
+Southeast Life,2025Q3,tax_ratio,-0.099413,18,19
+Samsung Life,2025Q3,tax_ratio,-0.084543,16,19
+T Life,2025Q3,tax_ratio,-0.011729,4,19
+BUI Life,2025Q3,tax_ratio,0.001655,1,19
+Phillip Life,2025Q3,tax_ratio,-0.34429,19,19
+Saha Life,2025Q3,tax_ratio,-0.023084,6,19
+AIA Thailand,2025Q3,npm,0.133533,13,19
+Thai Life,2025Q3,npm,0.344079,7,19
+Muang Thai Life,2025Q3,npm,0.331505,9,19
+Allianz Ayudhya,2025Q3,npm,0.300194,11,19
+FWD Thailand,2025Q3,npm,0.370176,5,19
+Krungthai-AXA Life,2025Q3,npm,0.351539,6,19
+Bangkok Life,2025Q3,npm,0.574452,2,19
+Prudential Life,2025Q3,npm,-0.038223,19,19
+Generali Life,2025Q3,npm,0.103706,16,19
+Ocean Life,2025Q3,npm,0.494429,3,19
+CHUBB Life,2025Q3,npm,0.075078,18,19
+Tokio Marine Life,2025Q3,npm,0.112166,14,19
+Dhipaya Life,2025Q3,npm,0.092532,17,19
+Southeast Life,2025Q3,npm,0.452881,4,19
+Samsung Life,2025Q3,npm,0.311523,10,19
+T Life,2025Q3,npm,0.293525,12,19
+BUI Life,2025Q3,npm,0.10405,15,19
+Phillip Life,2025Q3,npm,1.76514,1,19
+Saha Life,2025Q3,npm,0.335696,8,19
+AIA Thailand,2025Q3,current_loss_ratio,0.636055,12,19
+Thai Life,2025Q3,current_loss_ratio,0.764006,10,19
+Muang Thai Life,2025Q3,current_loss_ratio,0.81267,2,19
+Allianz Ayudhya,2025Q3,current_loss_ratio,0.556835,15,19
+FWD Thailand,2025Q3,current_loss_ratio,0.553219,16,19
+Krungthai-AXA Life,2025Q3,current_loss_ratio,0.800541,5,19
+Bangkok Life,2025Q3,current_loss_ratio,0.806958,4,19
+Prudential Life,2025Q3,current_loss_ratio,0.494276,17,19
+Generali Life,2025Q3,current_loss_ratio,0.586006,14,19
+Ocean Life,2025Q3,current_loss_ratio,0.809911,3,19
+CHUBB Life,2025Q3,current_loss_ratio,0.777114,8,19
+Tokio Marine Life,2025Q3,current_loss_ratio,0.794771,6,19
+Dhipaya Life,2025Q3,current_loss_ratio,0.899561,1,19
+Southeast Life,2025Q3,current_loss_ratio,0.785128,7,19
+Samsung Life,2025Q3,current_loss_ratio,0.469429,19,19
+T Life,2025Q3,current_loss_ratio,0.481946,18,19
+BUI Life,2025Q3,current_loss_ratio,0.754404,11,19
+Phillip Life,2025Q3,current_loss_ratio,0.768539,9,19
+Saha Life,2025Q3,current_loss_ratio,0.617262,13,19
+AIA Thailand,2025Q3,csm_release_share,0.142815,14,19
+Thai Life,2025Q3,csm_release_share,0.330244,2,19
+Muang Thai Life,2025Q3,csm_release_share,0.220047,9,19
+Allianz Ayudhya,2025Q3,csm_release_share,0.364602,1,19
+FWD Thailand,2025Q3,csm_release_share,0.25559,6,19
+Krungthai-AXA Life,2025Q3,csm_release_share,0.248258,7,19
+Bangkok Life,2025Q3,csm_release_share,0.276186,5,19
+Prudential Life,2025Q3,csm_release_share,0.211244,10,19
+Generali Life,2025Q3,csm_release_share,0.084549,17,19
+Ocean Life,2025Q3,csm_release_share,0.230593,8,19
+CHUBB Life,2025Q3,csm_release_share,0.03393,18,19
+Tokio Marine Life,2025Q3,csm_release_share,0.169105,12,19
+Dhipaya Life,2025Q3,csm_release_share,0.123068,15,19
+Southeast Life,2025Q3,csm_release_share,0.296395,4,19
+Samsung Life,2025Q3,csm_release_share,0.321876,3,19
+T Life,2025Q3,csm_release_share,0.144912,13,19
+BUI Life,2025Q3,csm_release_share,0.026761,19,19
+Phillip Life,2025Q3,csm_release_share,0.09161,16,19
+Saha Life,2025Q3,csm_release_share,0.17632,11,19
+AIA Thailand,2025Q3,csm_growth,0.06716,9,19
+Thai Life,2025Q3,csm_growth,0.028073,12,19
+Muang Thai Life,2025Q3,csm_growth,0.057128,10,19
+Allianz Ayudhya,2025Q3,csm_growth,-0.021981,15,19
+FWD Thailand,2025Q3,csm_growth,0.14775,4,19
+Krungthai-AXA Life,2025Q3,csm_growth,-0.011305,14,19
+Bangkok Life,2025Q3,csm_growth,-0.005929,13,19
+Prudential Life,2025Q3,csm_growth,0.028983,11,19
+Generali Life,2025Q3,csm_growth,0.098096,7,19
+Ocean Life,2025Q3,csm_growth,-0.075282,18,19
+CHUBB Life,2025Q3,csm_growth,0.21178,2,19
+Tokio Marine Life,2025Q3,csm_growth,0.20162,3,19
+Dhipaya Life,2025Q3,csm_growth,0.108546,6,19
+Southeast Life,2025Q3,csm_growth,-0.025372,16,19
+Samsung Life,2025Q3,csm_growth,0.213495,1,19
+T Life,2025Q3,csm_growth,-0.061394,17,19
+BUI Life,2025Q3,csm_growth,0.086887,8,19
+Phillip Life,2025Q3,csm_growth,-0.182503,19,19
+Saha Life,2025Q3,csm_growth,0.124512,5,19
+AIA Thailand,2025Q3,csm_release_amount,9755,1,19
+Thai Life,2025Q3,csm_release_amount,8968.542,2,19
+Muang Thai Life,2025Q3,csm_release_amount,5050.692,5,19
+Allianz Ayudhya,2025Q3,csm_release_amount,7406.299,3,19
+FWD Thailand,2025Q3,csm_release_amount,5118.218,4,19
+Krungthai-AXA Life,2025Q3,csm_release_amount,4546.86,6,19
+Bangkok Life,2025Q3,csm_release_amount,2703.26,7,19
+Prudential Life,2025Q3,csm_release_amount,2027.175,8,19
+Generali Life,2025Q3,csm_release_amount,466.467,13,19
+Ocean Life,2025Q3,csm_release_amount,1011.213,9,19
+CHUBB Life,2025Q3,csm_release_amount,133.65786,15,19
+Tokio Marine Life,2025Q3,csm_release_amount,701.612805,11,19
+Dhipaya Life,2025Q3,csm_release_amount,347.816791,14,19
+Southeast Life,2025Q3,csm_release_amount,790.59,10,19
+Samsung Life,2025Q3,csm_release_amount,538.818,12,19
+T Life,2025Q3,csm_release_amount,49.065,17,19
+BUI Life,2025Q3,csm_release_amount,0.941748,19,19
+Phillip Life,2025Q3,csm_release_amount,32.375,18,19
+Saha Life,2025Q3,csm_release_amount,60.826563,16,19
+AIA Thailand,2025Q3,release_ratio,0.063464,18,19
+Thai Life,2025Q3,release_ratio,0.120286,10,19
+Muang Thai Life,2025Q3,release_ratio,0.091813,15,19
+Allianz Ayudhya,2025Q3,release_ratio,0.123253,9,19
+FWD Thailand,2025Q3,release_ratio,0.119916,11,19
+Krungthai-AXA Life,2025Q3,release_ratio,0.138096,6,19
+Bangkok Life,2025Q3,release_ratio,0.082371,17,19
+Prudential Life,2025Q3,release_ratio,0.125509,8,19
+Generali Life,2025Q3,release_ratio,0.158874,4,19
+Ocean Life,2025Q3,release_ratio,0.1119,12,19
+CHUBB Life,2025Q3,release_ratio,0.084081,16,19
+Tokio Marine Life,2025Q3,release_ratio,0.095249,14,19
+Dhipaya Life,2025Q3,release_ratio,0.104502,13,19
+Southeast Life,2025Q3,release_ratio,0.147683,5,19
+Samsung Life,2025Q3,release_ratio,0.128727,7,19
+T Life,2025Q3,release_ratio,0.365757,1,19
+BUI Life,2025Q3,release_ratio,0.219261,3,19
+Phillip Life,2025Q3,release_ratio,0.058031,19,19
+Saha Life,2025Q3,release_ratio,0.236968,2,19
+AIA Thailand,2025Q3,nb_to_release,1.521271,7,19
+Thai Life,2025Q3,nb_to_release,1.060845,11,19
+Muang Thai Life,2025Q3,nb_to_release,1.268919,8,19
+Allianz Ayudhya,2025Q3,nb_to_release,0.762833,15,19
+FWD Thailand,2025Q3,nb_to_release,2.001496,5,19
+Krungthai-AXA Life,2025Q3,nb_to_release,0.796897,14,19
+Bangkok Life,2025Q3,nb_to_release,0.986581,13,19
+Prudential Life,2025Q3,nb_to_release,1.035958,12,19
+Generali Life,2025Q3,nb_to_release,1.25658,9,19
+Ocean Life,2025Q3,nb_to_release,0.460464,17,19
+CHUBB Life,2025Q3,nb_to_release,8.641707,1,19
+Tokio Marine Life,2025Q3,nb_to_release,1.221717,10,19
+Dhipaya Life,2025Q3,nb_to_release,2.036541,4,19
+Southeast Life,2025Q3,nb_to_release,0.625788,16,19
+Samsung Life,2025Q3,nb_to_release,1.968616,6,19
+T Life,2025Q3,nb_to_release,0.215021,18,19
+BUI Life,2025Q3,nb_to_release,3.390752,3,19
+Phillip Life,2025Q3,nb_to_release,4.034193,2,19
+Saha Life,2025Q3,nb_to_release,0.057904,19,19
+AIA Thailand,2025Q3,csm_adj_ratio,0.013085,5,19
+Thai Life,2025Q3,csm_adj_ratio,-0.002346,9,19
+Muang Thai Life,2025Q3,csm_adj_ratio,0.009478,6,19
+Allianz Ayudhya,2025Q3,csm_adj_ratio,-0.022128,13,19
+FWD Thailand,2025Q3,csm_adj_ratio,0.008966,7,19
+Krungthai-AXA Life,2025Q3,csm_adj_ratio,-0.004671,11,19
+Bangkok Life,2025Q3,csm_adj_ratio,-0.026424,14,19
+Prudential Life,2025Q3,csm_adj_ratio,0.004953,8,19
+Generali Life,2025Q3,csm_adj_ratio,-0.032587,15,19
+Ocean Life,2025Q3,csm_adj_ratio,-0.048932,16,19
+CHUBB Life,2025Q3,csm_adj_ratio,-0.255269,18,19
+Tokio Marine Life,2025Q3,csm_adj_ratio,0.130081,3,19
+Dhipaya Life,2025Q3,csm_adj_ratio,-0.015679,12,19
+Southeast Life,2025Q3,csm_adj_ratio,-0.003776,10,19
+Samsung Life,2025Q3,csm_adj_ratio,0.051353,4,19
+T Life,2025Q3,csm_adj_ratio,0.213413,2,19
+BUI Life,2025Q3,csm_adj_ratio,-0.253046,17,19
+Phillip Life,2025Q3,csm_adj_ratio,-0.272317,19,19
+Saha Life,2025Q3,csm_adj_ratio,0.323982,1,19
+AIA Thailand,2025Q3,net_inv_ratio,0.16639,15,19
+Thai Life,2025Q3,net_inv_ratio,0.174998,14,19
+Muang Thai Life,2025Q3,net_inv_ratio,0.331801,10,19
+Allianz Ayudhya,2025Q3,net_inv_ratio,-0.016971,18,19
+FWD Thailand,2025Q3,net_inv_ratio,0.285368,13,19
+Krungthai-AXA Life,2025Q3,net_inv_ratio,0.331204,11,19
+Bangkok Life,2025Q3,net_inv_ratio,0.350464,9,19
+Prudential Life,2025Q3,net_inv_ratio,-0.405851,19,19
+Generali Life,2025Q3,net_inv_ratio,0.15497,16,19
+Ocean Life,2025Q3,net_inv_ratio,0.494287,5,19
+CHUBB Life,2025Q3,net_inv_ratio,0.741913,3,19
+Tokio Marine Life,2025Q3,net_inv_ratio,0.100673,17,19
+Dhipaya Life,2025Q3,net_inv_ratio,0.372121,8,19
+Southeast Life,2025Q3,net_inv_ratio,0.50359,4,19
+Samsung Life,2025Q3,net_inv_ratio,0.308899,12,19
+T Life,2025Q3,net_inv_ratio,0.420226,7,19
+BUI Life,2025Q3,net_inv_ratio,0.945054,1,19
+Phillip Life,2025Q3,net_inv_ratio,0.802715,2,19
+Saha Life,2025Q3,net_inv_ratio,0.44413,6,19
+AIA Thailand,2025Q3,oci_total,5095,6,19
+Thai Life,2025Q3,oci_total,33358.856,1,19
+Muang Thai Life,2025Q3,oci_total,11391.667,2,19
+Allianz Ayudhya,2025Q3,oci_total,3618.143,7,19
+FWD Thailand,2025Q3,oci_total,5116.533,5,19
+Krungthai-AXA Life,2025Q3,oci_total,6714.909,3,19
+Bangkok Life,2025Q3,oci_total,3178.711,8,19
+Prudential Life,2025Q3,oci_total,6158.93,4,19
+Generali Life,2025Q3,oci_total,402.021667,14,19
+Ocean Life,2025Q3,oci_total,1881.971,11,19
+CHUBB Life,2025Q3,oci_total,816.773587,13,19
+Tokio Marine Life,2025Q3,oci_total,2406.635026,10,19
+Dhipaya Life,2025Q3,oci_total,2647.1955,9,19
+Southeast Life,2025Q3,oci_total,-196.949,19,19
+Samsung Life,2025Q3,oci_total,1183.952,12,19
+T Life,2025Q3,oci_total,-63.683171,18,19
+BUI Life,2025Q3,oci_total,8.279994,17,19
+Phillip Life,2025Q3,oci_total,106.367745,16,19
+Saha Life,2025Q3,oci_total,138.84671,15,19
+AIA Thailand,2025Q3,oci_ratio,0.058595,15,19
+Thai Life,2025Q3,oci_ratio,0.266216,6,19
+Muang Thai Life,2025Q3,oci_ratio,0.105426,10,19
+Allianz Ayudhya,2025Q3,oci_ratio,0.299789,5,19
+FWD Thailand,2025Q3,oci_ratio,0.066046,14,19
+Krungthai-AXA Life,2025Q3,oci_ratio,0.324628,4,19
+Bangkok Life,2025Q3,oci_ratio,0.066144,13,19
+Prudential Life,2025Q3,oci_ratio,0.237773,7,19
+Generali Life,2025Q3,oci_ratio,0.151742,8,19
+Ocean Life,2025Q3,oci_ratio,0.084529,12,19
+CHUBB Life,2025Q3,oci_ratio,0.091491,11,19
+Tokio Marine Life,2025Q3,oci_ratio,0.426881,2,19
+Dhipaya Life,2025Q3,oci_ratio,0.550196,1,19
+Southeast Life,2025Q3,oci_ratio,-0.022644,18,19
+Samsung Life,2025Q3,oci_ratio,0.328732,3,19
+T Life,2025Q3,oci_ratio,-0.067308,19,19
+BUI Life,2025Q3,oci_ratio,0.018826,17,19
+Phillip Life,2025Q3,oci_ratio,0.03317,16,19
+Saha Life,2025Q3,oci_ratio,0.129702,9,19
+AIA Thailand,2025Q3,oci_offset,0.877276,8,18
+Thai Life,2025Q3,oci_offset,0.320061,17,18
+Muang Thai Life,2025Q3,oci_offset,0.75504,9,18
+Allianz Ayudhya,2025Q3,oci_offset,0.878255,7,18
+FWD Thailand,2025Q3,oci_offset,0.920608,6,18
+Krungthai-AXA Life,2025Q3,oci_offset,0.734581,10,18
+Bangkok Life,2025Q3,oci_offset,0.724809,11,18
+Prudential Life,2025Q3,oci_offset,0.934679,4,18
+Generali Life,2025Q3,oci_offset,0.561664,16,18
+Ocean Life,2025Q3,oci_offset,1.195036,2,18
+CHUBB Life,2025Q3,oci_offset,0.639196,15,18
+Tokio Marine Life,2025Q3,oci_offset,0.704669,12,18
+Dhipaya Life,2025Q3,oci_offset,0.925435,5,18
+Southeast Life,2025Q3,oci_offset,0.936577,3,18
+Samsung Life,2025Q3,oci_offset,0.701995,13,18
+T Life,2025Q3,oci_offset,2.273436,1,18
+Phillip Life,2025Q3,oci_offset,0.644018,14,18
+Saha Life,2025Q3,oci_offset,0.108237,18,18
+AIA Thailand,2025Q3,nb_csm_margin,0.154023,1,19
+Thai Life,2025Q3,nb_csm_margin,0.150425,2,19
+Muang Thai Life,2025Q3,nb_csm_margin,0.098529,9,19
+Allianz Ayudhya,2025Q3,nb_csm_margin,0.130159,5,19
+FWD Thailand,2025Q3,nb_csm_margin,0.131949,4,19
+Krungthai-AXA Life,2025Q3,nb_csm_margin,0.088832,12,19
+Bangkok Life,2025Q3,nb_csm_margin,0.08993,11,19
+Prudential Life,2025Q3,nb_csm_margin,0.055603,16,19
+Generali Life,2025Q3,nb_csm_margin,0.073945,15,19
+Ocean Life,2025Q3,nb_csm_margin,0.100785,7,19
+CHUBB Life,2025Q3,nb_csm_margin,0.127511,6,19
+Tokio Marine Life,2025Q3,nb_csm_margin,0.135859,3,19
+Dhipaya Life,2025Q3,nb_csm_margin,0.07565,14,19
+Southeast Life,2025Q3,nb_csm_margin,0.076447,13,19
+Samsung Life,2025Q3,nb_csm_margin,0.100403,8,19
+T Life,2025Q3,nb_csm_margin,0.008293,18,19
+BUI Life,2025Q3,nb_csm_margin,0.032004,17,19
+Phillip Life,2025Q3,nb_csm_margin,0.092178,10,19
+Saha Life,2025Q3,nb_csm_margin,0.006245,19,19
+AIA Thailand,2025Q3,acq_cost_ratio,0.187278,4,18
+Thai Life,2025Q3,acq_cost_ratio,0.136562,11,18
+Muang Thai Life,2025Q3,acq_cost_ratio,0.104761,16,18
+Allianz Ayudhya,2025Q3,acq_cost_ratio,0.146278,10,18
+FWD Thailand,2025Q3,acq_cost_ratio,0.133548,12,18
+Krungthai-AXA Life,2025Q3,acq_cost_ratio,0.125838,13,18
+Bangkok Life,2025Q3,acq_cost_ratio,0.083292,18,18
+Prudential Life,2025Q3,acq_cost_ratio,0.16945,7,18
+Generali Life,2025Q3,acq_cost_ratio,0.365724,1,18
+Ocean Life,2025Q3,acq_cost_ratio,0.095837,17,18
+CHUBB Life,2025Q3,acq_cost_ratio,0.183563,5,18
+Tokio Marine Life,2025Q3,acq_cost_ratio,0.108454,14,18
+Dhipaya Life,2025Q3,acq_cost_ratio,0.104863,15,18
+Southeast Life,2025Q3,acq_cost_ratio,0.161146,8,18
+Samsung Life,2025Q3,acq_cost_ratio,0.21571,3,18
+T Life,2025Q3,acq_cost_ratio,0.146578,9,18
+Phillip Life,2025Q3,acq_cost_ratio,0.181373,6,18
+Saha Life,2025Q3,acq_cost_ratio,0.253067,2,18
+AIA Thailand,2025Q3,nb_claims_ratio,0.639799,17,18
+Thai Life,2025Q3,nb_claims_ratio,0.679539,15,18
+Muang Thai Life,2025Q3,nb_claims_ratio,0.775201,5,18
+Allianz Ayudhya,2025Q3,nb_claims_ratio,0.688731,13,18
+FWD Thailand,2025Q3,nb_claims_ratio,0.723383,11,18
+Krungthai-AXA Life,2025Q3,nb_claims_ratio,0.774174,6,18
+Bangkok Life,2025Q3,nb_claims_ratio,0.809236,4,18
+Prudential Life,2025Q3,nb_claims_ratio,0.765324,8,18
+Generali Life,2025Q3,nb_claims_ratio,0.552011,18,18
+Ocean Life,2025Q3,nb_claims_ratio,0.769111,7,18
+CHUBB Life,2025Q3,nb_claims_ratio,0.66259,16,18
+Tokio Marine Life,2025Q3,nb_claims_ratio,0.728981,10,18
+Dhipaya Life,2025Q3,nb_claims_ratio,0.819674,3,18
+Southeast Life,2025Q3,nb_claims_ratio,0.7557,9,18
+Samsung Life,2025Q3,nb_claims_ratio,0.683823,14,18
+T Life,2025Q3,nb_claims_ratio,0.853755,2,18
+Phillip Life,2025Q3,nb_claims_ratio,0.693902,12,18
+Saha Life,2025Q3,nb_claims_ratio,0.85817,1,18
+AIA Thailand,2025Q3,onerous_ratio,0.001685,16,19
+Thai Life,2025Q3,onerous_ratio,0.000642,17,19
+Muang Thai Life,2025Q3,onerous_ratio,0.095956,7,19
+Allianz Ayudhya,2025Q3,onerous_ratio,0,19,19
+FWD Thailand,2025Q3,onerous_ratio,0.002745,14,19
+Krungthai-AXA Life,2025Q3,onerous_ratio,0.010251,12,19
+Bangkok Life,2025Q3,onerous_ratio,0.02714,11,19
+Prudential Life,2025Q3,onerous_ratio,0.044595,10,19
+Generali Life,2025Q3,onerous_ratio,0.000285,18,19
+Ocean Life,2025Q3,onerous_ratio,0.00759,13,19
+CHUBB Life,2025Q3,onerous_ratio,0.122408,6,19
+Tokio Marine Life,2025Q3,onerous_ratio,0.002578,15,19
+Dhipaya Life,2025Q3,onerous_ratio,0.23941,5,19
+Southeast Life,2025Q3,onerous_ratio,0.265716,4,19
+Samsung Life,2025Q3,onerous_ratio,0.090555,8,19
+T Life,2025Q3,onerous_ratio,4.124645,2,19
+BUI Life,2025Q3,onerous_ratio,1.895724,3,19
+Phillip Life,2025Q3,onerous_ratio,0.056735,9,19
+Saha Life,2025Q3,onerous_ratio,30.900304,1,19
+AIA Thailand,2025Q3,rev_share,0.306736,1,19
+Thai Life,2025Q3,rev_share,0.121955,2,19
+Muang Thai Life,2025Q3,rev_share,0.103074,3,19
+Allianz Ayudhya,2025Q3,rev_share,0.091221,4,19
+FWD Thailand,2025Q3,rev_share,0.089926,5,19
+Krungthai-AXA Life,2025Q3,rev_share,0.082247,6,19
+Bangkok Life,2025Q3,rev_share,0.043954,7,19
+Prudential Life,2025Q3,rev_share,0.043094,8,19
+Generali Life,2025Q3,rev_share,0.024776,9,19
+Ocean Life,2025Q3,rev_share,0.019693,10,19
+CHUBB Life,2025Q3,rev_share,0.01769,12,19
+Tokio Marine Life,2025Q3,rev_share,0.018632,11,19
+Dhipaya Life,2025Q3,rev_share,0.012692,13,19
+Southeast Life,2025Q3,rev_share,0.011978,14,19
+Samsung Life,2025Q3,rev_share,0.007517,15,19
+T Life,2025Q3,rev_share,0.00152,18,19
+BUI Life,2025Q3,rev_share,0.000158,19,19
+Phillip Life,2025Q3,rev_share,0.001587,16,19
+Saha Life,2025Q3,rev_share,0.001549,17,19
+AIA Thailand,2025Q3,csm_share,0.314544,1,19
+Thai Life,2025Q3,csm_share,0.14575,2,19
+Muang Thai Life,2025Q3,csm_share,0.110059,4,19
+Allianz Ayudhya,2025Q3,csm_share,0.117176,3,19
+FWD Thailand,2025Q3,csm_share,0.083459,5,19
+Krungthai-AXA Life,2025Q3,csm_share,0.063417,7,19
+Bangkok Life,2025Q3,csm_share,0.066157,6,19
+Prudential Life,2025Q3,csm_share,0.031437,8,19
+Generali Life,2025Q3,csm_share,0.005557,14,19
+Ocean Life,2025Q3,csm_share,0.017787,9,19
+CHUBB Life,2025Q3,csm_share,0.0032,15,19
+Tokio Marine Life,2025Q3,csm_share,0.014696,10,19
+Dhipaya Life,2025Q3,csm_share,0.006591,13,19
+Southeast Life,2025Q3,csm_share,0.010228,11,19
+Samsung Life,2025Q3,csm_share,0.008125,12,19
+T Life,2025Q3,csm_share,0.000209,18,19
+BUI Life,2025Q3,csm_share,0.000008,19,19
+Phillip Life,2025Q3,csm_share,0.001147,16,19
+Saha Life,2025Q3,csm_share,0.000454,17,19
+AIA Thailand,2025Q3,nb_csm_share,0.245196,1,19
+Thai Life,2025Q3,nb_csm_share,0.1572,3,19
+Muang Thai Life,2025Q3,nb_csm_share,0.105892,4,19
+Allianz Ayudhya,2025Q3,nb_csm_share,0.093349,5,19
+FWD Thailand,2025Q3,nb_csm_share,0.169259,2,19
+Krungthai-AXA Life,2025Q3,nb_csm_share,0.059868,6,19
+Bangkok Life,2025Q3,nb_csm_share,0.044066,7,19
+Prudential Life,2025Q3,nb_csm_share,0.034699,8,19
+Generali Life,2025Q3,nb_csm_share,0.009685,13,19
+Ocean Life,2025Q3,nb_csm_share,0.007693,15,19
+CHUBB Life,2025Q3,nb_csm_share,0.019084,9,19
+Tokio Marine Life,2025Q3,nb_csm_share,0.014163,11,19
+Dhipaya Life,2025Q3,nb_csm_share,0.011704,12,19
+Southeast Life,2025Q3,nb_csm_share,0.008174,14,19
+Samsung Life,2025Q3,nb_csm_share,0.017526,10,19
+T Life,2025Q3,nb_csm_share,0.000174,17,19
+BUI Life,2025Q3,nb_csm_share,0.000053,19,19
+Phillip Life,2025Q3,nb_csm_share,0.002158,16,19
+Saha Life,2025Q3,nb_csm_share,0.000058,18,19
+AIA Thailand,2025Q3,pbt_share,0.160707,2,19
+Thai Life,2025Q3,pbt_share,0.163531,1,19
+Muang Thai Life,2025Q3,pbt_share,0.133551,3,19
+Allianz Ayudhya,2025Q3,pbt_share,0.107138,6,19
+FWD Thailand,2025Q3,pbt_share,0.131812,4,19
+Krungthai-AXA Life,2025Q3,pbt_share,0.112464,5,19
+Bangkok Life,2025Q3,pbt_share,0.089851,7,19
+Prudential Life,2025Q3,pbt_share,-0.005041,19,19
+Generali Life,2025Q3,pbt_share,0.007994,12,19
+Ocean Life,2025Q3,pbt_share,0.035831,8,19
+CHUBB Life,2025Q3,pbt_share,0.005706,14,19
+Tokio Marine Life,2025Q3,pbt_share,0.007907,13,19
+Dhipaya Life,2025Q3,pbt_share,0.004617,15,19
+Southeast Life,2025Q3,pbt_share,0.020795,9,19
+Samsung Life,2025Q3,pbt_share,0.009359,11,19
+T Life,2025Q3,pbt_share,0.001459,17,19
+BUI Life,2025Q3,pbt_share,0.000051,18,19
+Phillip Life,2025Q3,pbt_share,0.010523,10,19
+Saha Life,2025Q3,pbt_share,0.001747,16,19
