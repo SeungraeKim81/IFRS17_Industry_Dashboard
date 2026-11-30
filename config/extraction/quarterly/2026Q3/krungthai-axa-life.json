@@ -1,0 +1,530 @@
+{
+ "company": "Krungthai-AXA Life",
+ "company_id": "krungthai-axa-life",
+ "period": "2026Q3",
+ "source": {
+  "drive_file_id": "1duItO-fNVAyrnNwxTt1JoVpq-2mGomDF",
+  "original_name": "02_FS_AXA_3Q2026.pdf",
+  "sha256": "48b665739ae9166b5dd799a1362f7373e97c5e713a9364d7f1e2bdc548ac089b",
+  "doc_type": "Reviewed condensed interim financial statements 3Q2026 (Thai)",
+  "pages": 75,
+  "text_layer": "no (scanned)"
+ },
+ "notes": "Quarterly (9 months to 30 September 2026 = year to date). Scanned; read locally, pages located by their headings (file page numbers). Reviewed, not audited (EY). Thousand Baht. SCI three months p.5, nine months p.7, OCI p.8, SOCE p.9 (sideways). Note 3 nine-month total columns give revenue (p.18) and expenses (p.19; incurred claims and amortisation include PAA). The insurance-contract notes are split by product group: 4 non-participating, 5 participating (indirect), 6 universal life, 7 participating (direct) / unit-linked. CSM roll-forward = sum of the CSM columns of 4.2 + 5.2 + 6.2 + 7.2 (p.26, 31, 36, 40; nine months); new business = 4.3 + 5.3 + 7.3 (p.28, 33, 42; universal life wrote none). Each summed item records the group 4 page. Future-service change = change in estimates + experience adjustment (CSM columns; onerous rows have no CSM). Accretion = the profit-or-loss part of the insurance-finance row (CSM column; '-' for group 7). Other revenue = รายการอื่น (positive year to date this time). Other expense = other finance costs + other operating expenses. OCI on insurance and reinsurance contracts is one line.",
+ "ytd_months": 9,
+ "items": {
+  "ra_release": {
+   "2026Q3": {
+    "page": 18,
+    "printed": "334,275",
+    "unit": "thousand_baht",
+    "sign": 1,
+    "note": "3 total",
+    "heading_seen": "3. รายได้และผลการดำเนินงานการบริการประกันภัย (สำหรับงวดเก้าเดือนสิ้นสุดวันที่ 30 กันยายน 2569, revenue by product group, total column)"
+   }
+  },
+  "bel_release": {
+   "2026Q3": {
+    "page": 18,
+    "printed": "10,811,197",
+    "unit": "thousand_baht",
+    "sign": 1,
+    "note": "3 total",
+    "heading_seen": "3. รายได้และผลการดำเนินงานการบริการประกันภัย (สำหรับงวดเก้าเดือนสิ้นสุดวันที่ 30 กันยายน 2569, revenue by product group, total column)"
+   }
+  },
+  "paa_revenue": {
+   "2026Q3": {
+    "page": 18,
+    "printed": "1,714,496",
+    "unit": "thousand_baht",
+    "sign": 1,
+    "note": "3 total (group PAA)",
+    "heading_seen": "3. รายได้และผลการดำเนินงานการบริการประกันภัย (สำหรับงวดเก้าเดือนสิ้นสุดวันที่ 30 กันยายน 2569, revenue by product group, total column)"
+   }
+  },
+  "other_revenue": {
+   "2026Q3": {
+    "page": 18,
+    "printed": "31,219",
+    "unit": "thousand_baht",
+    "sign": 1,
+    "note": "3 รายการอื่น",
+    "heading_seen": "3. รายได้และผลการดำเนินงานการบริการประกันภัย (สำหรับงวดเก้าเดือนสิ้นสุดวันที่ 30 กันยายน 2569, revenue by product group, total column)"
+   }
+  },
+  "incurred_claims": {
+   "2026Q3": {
+    "page": 19,
+    "printed": "(11,052,677)",
+    "unit": "thousand_baht",
+    "sign": 1,
+    "note": "3 total (includes PAA)",
+    "heading_seen": "3. continued (สำหรับงวดเก้าเดือนสิ้นสุดวันที่ 30 กันยายน 2569, ค่าใช้จ่ายในการบริการประกันภัย, total column)"
+   }
+  },
+  "past_service": {
+   "2026Q3": {
+    "page": 19,
+    "printed": "(15,586)",
+    "unit": "thousand_baht",
+    "sign": 1,
+    "note": "3 total",
+    "heading_seen": "3. continued (สำหรับงวดเก้าเดือนสิ้นสุดวันที่ 30 กันยายน 2569, ค่าใช้จ่ายในการบริการประกันภัย, total column)"
+   }
+  },
+  "loss_component": {
+   "2026Q3": {
+    "page": 19,
+    "printed": "(102,047)",
+    "unit": "thousand_baht",
+    "sign": 1,
+    "note": "3 total",
+    "heading_seen": "3. continued (สำหรับงวดเก้าเดือนสิ้นสุดวันที่ 30 กันยายน 2569, ค่าใช้จ่ายในการบริการประกันภัย, total column)"
+   }
+  },
+  "acq_recovery": {
+   "2026Q3": {
+    "page": 18,
+    "printed": "1,600,570",
+    "unit": "thousand_baht",
+    "sign": 1,
+    "note": "3 total",
+    "heading_seen": "3. รายได้และผลการดำเนินงานการบริการประกันภัย (สำหรับงวดเก้าเดือนสิ้นสุดวันที่ 30 กันยายน 2569, revenue by product group, total column)"
+   }
+  },
+  "acq_amortisation": {
+   "2026Q3": {
+    "page": 19,
+    "printed": "(1,806,282)",
+    "unit": "thousand_baht",
+    "sign": 1,
+    "note": "3 total (includes PAA)",
+    "heading_seen": "3. continued (สำหรับงวดเก้าเดือนสิ้นสุดวันที่ 30 กันยายน 2569, ค่าใช้จ่ายในการบริการประกันภัย, total column)"
+   }
+  },
+  "net_investment_income": {
+   "2026Q3": {
+    "page": 7,
+    "printed": "7,407,964",
+    "unit": "thousand_baht",
+    "sign": 1,
+    "note": "SCI",
+    "heading_seen": "งบกำไรขาดทุนเบ็ดเสร็จ สำหรับงวดเก้าเดือนสิ้นสุดวันที่ 30 กันยายน 2569 (หน่วย: พันบาท)"
+   }
+  },
+  "ifie": {
+   "2026Q3": {
+    "page": 7,
+    "printed": "(5,772,758)",
+    "unit": "thousand_baht",
+    "sign": 1,
+    "note": "SCI",
+    "heading_seen": "งบกำไรขาดทุนเบ็ดเสร็จ สำหรับงวดเก้าเดือนสิ้นสุดวันที่ 30 กันยายน 2569 (หน่วย: พันบาท)"
+   }
+  },
+  "other_expense": {
+   "2026Q3": {
+    "page": 7,
+    "printed": [
+     "(272,158)",
+     "(420,637)"
+    ],
+    "unit": "thousand_baht",
+    "sign": 1,
+    "note": "SCI other finance costs + other operating expenses",
+    "heading_seen": "งบกำไรขาดทุนเบ็ดเสร็จ สำหรับงวดเก้าเดือนสิ้นสุดวันที่ 30 กันยายน 2569 (หน่วย: พันบาท)"
+   }
+  },
+  "other_income": {
+   "2026Q3": {
+    "page": 7,
+    "printed": "16,139",
+    "unit": "thousand_baht",
+    "sign": 1,
+    "note": "SCI",
+    "heading_seen": "งบกำไรขาดทุนเบ็ดเสร็จ สำหรับงวดเก้าเดือนสิ้นสุดวันที่ 30 กันยายน 2569 (หน่วย: พันบาท)"
+   }
+  },
+  "income_tax": {
+   "2026Q3": {
+    "page": 7,
+    "printed": "(1,299,723)",
+    "unit": "thousand_baht",
+    "sign": 1,
+    "note": "SCI",
+    "heading_seen": "งบกำไรขาดทุนเบ็ดเสร็จ สำหรับงวดเก้าเดือนสิ้นสุดวันที่ 30 กันยายน 2569 (หน่วย: พันบาท)"
+   }
+  },
+  "net_profit": {
+   "2026Q3": {
+    "page": 7,
+    "printed": "5,428,161",
+    "unit": "thousand_baht",
+    "sign": 1,
+    "note": "SCI",
+    "heading_seen": "งบกำไรขาดทุนเบ็ดเสร็จ สำหรับงวดเก้าเดือนสิ้นสุดวันที่ 30 กันยายน 2569 (หน่วย: พันบาท)"
+   }
+  },
+  "reinsurance_result": {
+   "2026Q3": {
+    "page": 7,
+    "printed": "(41,103)",
+    "unit": "thousand_baht",
+    "sign": 1,
+    "note": "SCI",
+    "heading_seen": "งบกำไรขาดทุนเบ็ดเสร็จ สำหรับงวดเก้าเดือนสิ้นสุดวันที่ 30 กันยายน 2569 (หน่วย: พันบาท)"
+   }
+  },
+  "csm_nb": {
+   "2026Q3": {
+    "page": 26,
+    "printed": [
+     "3,953,795",
+     "1,382,835",
+     "-",
+     "74,455"
+    ],
+    "unit": "thousand_baht",
+    "sign": 1,
+    "note": "sum of groups 4, 5, 6, 7 (CSM column)",
+    "heading_seen": "4.2 กระทบยอดการวัดมูลค่าองค์ประกอบของยอดคงเหลือในสัญญาประกันภัย (ประเภทไม่มีส่วนร่วมรับผลประโยชน์; สำหรับงวดเก้าเดือนสิ้นสุดวันที่ 30 กันยายน 2569; also 5.2 p.31, 6.2 p.36, 7.2 p.40)"
+   }
+  },
+  "csm_accretion": {
+   "2026Q3": {
+    "page": 26,
+    "printed": [
+     "794,713",
+     "224,627",
+     "1,235",
+     "-"
+    ],
+    "unit": "thousand_baht",
+    "sign": 1,
+    "note": "sum of groups 4, 5, 6, 7 (CSM column), finance row recognised in profit or loss",
+    "heading_seen": "4.2 กระทบยอดการวัดมูลค่าองค์ประกอบของยอดคงเหลือในสัญญาประกันภัย (ประเภทไม่มีส่วนร่วมรับผลประโยชน์; สำหรับงวดเก้าเดือนสิ้นสุดวันที่ 30 กันยายน 2569; also 5.2 p.31, 6.2 p.36, 7.2 p.40)"
+   }
+  },
+  "csm_future_service": {
+   "2026Q3": {
+    "page": 26,
+    "printed": [
+     "(1,525,977)",
+     "(89,333)",
+     "(43,129)",
+     "82,178",
+     "(542)",
+     "(12,591)",
+     "(80,771)",
+     "75,079"
+    ],
+    "unit": "thousand_baht",
+    "sign": 1,
+    "note": "sum of groups 4, 5, 6, 7 (CSM column), change in estimates + experience adjustment",
+    "heading_seen": "4.2 กระทบยอดการวัดมูลค่าองค์ประกอบของยอดคงเหลือในสัญญาประกันภัย (ประเภทไม่มีส่วนร่วมรับผลประโยชน์; สำหรับงวดเก้าเดือนสิ้นสุดวันที่ 30 กันยายน 2569; also 5.2 p.31, 6.2 p.36, 7.2 p.40)"
+   }
+  },
+  "csm_release": {
+   "2026Q3": {
+    "page": 26,
+    "printed": [
+     "(3,308,871)",
+     "(900,905)",
+     "(4,080)",
+     "(81,416)"
+    ],
+    "unit": "thousand_baht",
+    "sign": 1,
+    "note": "sum of groups 4, 5, 6, 7 (CSM column) (equals 3)",
+    "heading_seen": "4.2 กระทบยอดการวัดมูลค่าองค์ประกอบของยอดคงเหลือในสัญญาประกันภัย (ประเภทไม่มีส่วนร่วมรับผลประโยชน์; สำหรับงวดเก้าเดือนสิ้นสุดวันที่ 30 กันยายน 2569; also 5.2 p.31, 6.2 p.36, 7.2 p.40)"
+   }
+  },
+  "nb_pv_premium": {
+   "2026Q3": {
+    "page": 28,
+    "printed": [
+     "(33,040,372)",
+     "(8,863,648)",
+     "(1,654,351)"
+    ],
+    "unit": "thousand_baht",
+    "sign": -1,
+    "note": "groups 4, 5, 7 totals",
+    "heading_seen": "4.3 ผลกระทบของสัญญาที่รับรู้ในรอบระยะเวลา (สำหรับงวดเก้าเดือนสิ้นสุดวันที่ 30 กันยายน 2569; also 5.3 p.33, 7.3 p.42)"
+   }
+  },
+  "nb_pv_acq": {
+   "2026Q3": {
+    "page": 28,
+    "printed": [
+     "4,376,551",
+     "853,151",
+     "233,771"
+    ],
+    "unit": "thousand_baht",
+    "sign": 1,
+    "note": "groups 4, 5, 7 totals",
+    "heading_seen": "4.3 ผลกระทบของสัญญาที่รับรู้ในรอบระยะเวลา (สำหรับงวดเก้าเดือนสิ้นสุดวันที่ 30 กันยายน 2569; also 5.3 p.33, 7.3 p.42)"
+   }
+  },
+  "nb_pv_claims": {
+   "2026Q3": {
+    "page": 28,
+    "printed": [
+     "24,377,524",
+     "6,550,408",
+     "1,306,852"
+    ],
+    "unit": "thousand_baht",
+    "sign": 1,
+    "note": "groups 4, 5, 7 totals",
+    "heading_seen": "4.3 ผลกระทบของสัญญาที่รับรู้ในรอบระยะเวลา (สำหรับงวดเก้าเดือนสิ้นสุดวันที่ 30 กันยายน 2569; also 5.3 p.33, 7.3 p.42)"
+   }
+  },
+  "nb_ra": {
+   "2026Q3": {
+    "page": 28,
+    "printed": [
+     "355,498",
+     "77,254",
+     "39,273"
+    ],
+    "unit": "thousand_baht",
+    "sign": 1,
+    "note": "groups 4, 5, 7 totals",
+    "heading_seen": "4.3 ผลกระทบของสัญญาที่รับรู้ในรอบระยะเวลา (สำหรับงวดเก้าเดือนสิ้นสุดวันที่ 30 กันยายน 2569; also 5.3 p.33, 7.3 p.42)"
+   }
+  },
+  "nb_csm": {
+   "2026Q3": {
+    "page": 28,
+    "printed": [
+     "3,953,795",
+     "1,382,835",
+     "74,455"
+    ],
+    "unit": "thousand_baht",
+    "sign": 1,
+    "note": "groups 4, 5, 7 totals",
+    "heading_seen": "4.3 ผลกระทบของสัญญาที่รับรู้ในรอบระยะเวลา (สำหรับงวดเก้าเดือนสิ้นสุดวันที่ 30 กันยายน 2569; also 5.3 p.33, 7.3 p.42)"
+   }
+  },
+  "csm_open": {
+   "2026Q3": {
+    "page": 26,
+    "printed": [
+     "33,147,373",
+     "8,705,672",
+     "49,679",
+     "756,752"
+    ],
+    "unit": "thousand_baht",
+    "sign": 1,
+    "note": "sum of groups 4, 5, 6, 7 (CSM column), net opening",
+    "heading_seen": "4.2 กระทบยอดการวัดมูลค่าองค์ประกอบของยอดคงเหลือในสัญญาประกันภัย (ประเภทไม่มีส่วนร่วมรับผลประโยชน์; สำหรับงวดเก้าเดือนสิ้นสุดวันที่ 30 กันยายน 2569; also 5.2 p.31, 6.2 p.36, 7.2 p.40)"
+   }
+  },
+  "csm_close": {
+   "2026Q3": {
+    "page": 26,
+    "printed": [
+     "32,971,700",
+     "9,451,278",
+     "33,701",
+     "744,099"
+    ],
+    "unit": "thousand_baht",
+    "sign": 1,
+    "note": "sum of groups 4, 5, 6, 7 (CSM column), net closing",
+    "heading_seen": "4.2 กระทบยอดการวัดมูลค่าองค์ประกอบของยอดคงเหลือในสัญญาประกันภัย (ประเภทไม่มีส่วนร่วมรับผลประโยชน์; สำหรับงวดเก้าเดือนสิ้นสุดวันที่ 30 กันยายน 2569; also 5.2 p.31, 6.2 p.36, 7.2 p.40)"
+   }
+  },
+  "nb_loss_component": {
+   "2026Q3": {
+    "page": 28,
+    "printed": [
+     "22,996",
+     "-",
+     "-"
+    ],
+    "unit": "thousand_baht",
+    "sign": 1,
+    "note": "groups 4, 5, 7 totals",
+    "heading_seen": "4.3 ผลกระทบของสัญญาที่รับรู้ในรอบระยะเวลา (สำหรับงวดเก้าเดือนสิ้นสุดวันที่ 30 กันยายน 2569; also 5.3 p.33, 7.3 p.42)"
+   }
+  },
+  "insurance_revenue": {
+   "2026Q3": {
+    "page": 7,
+    "printed": "18,787,029",
+    "unit": "thousand_baht",
+    "sign": 1,
+    "note": "SCI (equals 3)",
+    "heading_seen": "งบกำไรขาดทุนเบ็ดเสร็จ สำหรับงวดเก้าเดือนสิ้นสุดวันที่ 30 กันยายน 2569 (หน่วย: พันบาท)"
+   }
+  },
+  "insurance_service_expense": {
+   "2026Q3": {
+    "page": 7,
+    "printed": "(12,976,592)",
+    "unit": "thousand_baht",
+    "sign": 1,
+    "note": "SCI (equals 3)",
+    "heading_seen": "งบกำไรขาดทุนเบ็ดเสร็จ สำหรับงวดเก้าเดือนสิ้นสุดวันที่ 30 กันยายน 2569 (หน่วย: พันบาท)"
+   }
+  },
+  "oci_debt_fvoci": {
+   "2026Q3": {
+    "page": 8,
+    "printed": "(22,144,106)",
+    "unit": "thousand_baht",
+    "sign": 1,
+    "note": "SCI OCI, debt instruments at FVOCI before tax (fair-value line only; reclassifications to profit or loss and hedging lines left out)",
+    "heading_seen": "งบกำไรขาดทุนเบ็ดเสร็จ (ต่อ) สำหรับงวดเก้าเดือนสิ้นสุดวันที่ 30 กันยายน 2569, กำไรขาดทุนเบ็ดเสร็จอื่น (หน่วย: พันบาท)"
+   }
+  },
+  "oci_ins_finance": {
+   "2026Q3": {
+    "page": 8,
+    "printed": "18,426,084",
+    "unit": "thousand_baht",
+    "sign": 1,
+    "note": "SCI OCI, insurance contracts issued before tax; one line for insurance contracts issued and reinsurance contracts held",
+    "heading_seen": "งบกำไรขาดทุนเบ็ดเสร็จ (ต่อ) สำหรับงวดเก้าเดือนสิ้นสุดวันที่ 30 กันยายน 2569, กำไรขาดทุนเบ็ดเสร็จอื่น (หน่วย: พันบาท)"
+   }
+  },
+  "oci_reins_finance": {
+   "2026Q3": {
+    "page": 8,
+    "not_disclosed": "",
+    "heading_seen": "งบกำไรขาดทุนเบ็ดเสร็จ (ต่อ) สำหรับงวดเก้าเดือนสิ้นสุดวันที่ 30 กันยายน 2569, กำไรขาดทุนเบ็ดเสร็จอื่น (หน่วย: พันบาท)"
+   }
+  },
+  "oci_equity_fvoci": {
+   "2026Q3": {
+    "page": 8,
+    "printed": "2,005,413",
+    "unit": "thousand_baht",
+    "sign": 1,
+    "note": "SCI OCI, equity instruments at FVOCI before tax",
+    "heading_seen": "งบกำไรขาดทุนเบ็ดเสร็จ (ต่อ) สำหรับงวดเก้าเดือนสิ้นสุดวันที่ 30 กันยายน 2569, กำไรขาดทุนเบ็ดเสร็จอื่น (หน่วย: พันบาท)"
+   }
+  },
+  "oci_total": {
+   "2026Q3": {
+    "page": 8,
+    "printed": "(5,170,830)",
+    "unit": "thousand_baht",
+    "sign": 1,
+    "note": "SCI other comprehensive income for the period, net of tax",
+    "heading_seen": "งบกำไรขาดทุนเบ็ดเสร็จ (ต่อ) สำหรับงวดเก้าเดือนสิ้นสุดวันที่ 30 กันยายน 2569, กำไรขาดทุนเบ็ดเสร็จอื่น (หน่วย: พันบาท)"
+   }
+  },
+  "equity_open": {
+   "2026Q3": {
+    "page": 9,
+    "printed": "31,786,748",
+    "unit": "thousand_baht",
+    "sign": 1,
+    "note": "SOCE total equity at 1 January 2569 (page printed sideways)",
+    "heading_seen": "งบการเปลี่ยนแปลงส่วนของเจ้าของ สำหรับงวดเก้าเดือนสิ้นสุดวันที่ 30 กันยายน 2569 (หน่วย: พันบาท, printed sideways)"
+   }
+  }
+ },
+ "items_3m": {
+  "insurance_revenue": {
+   "2026Q3": {
+    "page": 5,
+    "printed": "6,291,253",
+    "unit": "thousand_baht",
+    "sign": 1,
+    "note": "SCI three months",
+    "heading_seen": "งบกำไรขาดทุนเบ็ดเสร็จ สำหรับงวดสามเดือนสิ้นสุดวันที่ 30 กันยายน 2569 (หน่วย: พันบาท)"
+   }
+  },
+  "insurance_service_expense": {
+   "2026Q3": {
+    "page": 5,
+    "printed": "(4,563,606)",
+    "unit": "thousand_baht",
+    "sign": 1,
+    "note": "SCI three months",
+    "heading_seen": "งบกำไรขาดทุนเบ็ดเสร็จ สำหรับงวดสามเดือนสิ้นสุดวันที่ 30 กันยายน 2569 (หน่วย: พันบาท)"
+   }
+  },
+  "reinsurance_result": {
+   "2026Q3": {
+    "page": 5,
+    "printed": "(13,650)",
+    "unit": "thousand_baht",
+    "sign": 1,
+    "note": "SCI three months",
+    "heading_seen": "งบกำไรขาดทุนเบ็ดเสร็จ สำหรับงวดสามเดือนสิ้นสุดวันที่ 30 กันยายน 2569 (หน่วย: พันบาท)"
+   }
+  },
+  "net_investment_income": {
+   "2026Q3": {
+    "page": 5,
+    "printed": "1,865,091",
+    "unit": "thousand_baht",
+    "sign": 1,
+    "note": "SCI three months",
+    "heading_seen": "งบกำไรขาดทุนเบ็ดเสร็จ สำหรับงวดสามเดือนสิ้นสุดวันที่ 30 กันยายน 2569 (หน่วย: พันบาท)"
+   }
+  },
+  "ifie": {
+   "2026Q3": {
+    "page": 5,
+    "printed": "(1,707,276)",
+    "unit": "thousand_baht",
+    "sign": 1,
+    "note": "SCI three months",
+    "heading_seen": "งบกำไรขาดทุนเบ็ดเสร็จ สำหรับงวดสามเดือนสิ้นสุดวันที่ 30 กันยายน 2569 (หน่วย: พันบาท)"
+   }
+  },
+  "other_expense": {
+   "2026Q3": {
+    "page": 5,
+    "printed": [
+     "(80,914)",
+     "(144,831)"
+    ],
+    "unit": "thousand_baht",
+    "sign": 1,
+    "note": "SCI three months, other finance costs + other operating expenses",
+    "heading_seen": "งบกำไรขาดทุนเบ็ดเสร็จ สำหรับงวดสามเดือนสิ้นสุดวันที่ 30 กันยายน 2569 (หน่วย: พันบาท)"
+   }
+  },
+  "other_income": {
+   "2026Q3": {
+    "page": 5,
+    "printed": "10,833",
+    "unit": "thousand_baht",
+    "sign": 1,
+    "note": "SCI three months",
+    "heading_seen": "งบกำไรขาดทุนเบ็ดเสร็จ สำหรับงวดสามเดือนสิ้นสุดวันที่ 30 กันยายน 2569 (หน่วย: พันบาท)"
+   }
+  },
+  "income_tax": {
+   "2026Q3": {
+    "page": 5,
+    "printed": "(323,477)",
+    "unit": "thousand_baht",
+    "sign": 1,
+    "note": "SCI three months",
+    "heading_seen": "งบกำไรขาดทุนเบ็ดเสร็จ สำหรับงวดสามเดือนสิ้นสุดวันที่ 30 กันยายน 2569 (หน่วย: พันบาท)"
+   }
+  },
+  "net_profit": {
+   "2026Q3": {
+    "page": 5,
+    "printed": "1,333,423",
+    "unit": "thousand_baht",
+    "sign": 1,
+    "note": "SCI three months",
+    "heading_seen": "งบกำไรขาดทุนเบ็ดเสร็จ สำหรับงวดสามเดือนสิ้นสุดวันที่ 30 กันยายน 2569 (หน่วย: พันบาท)"
+   }
+  }
+ }
+}
